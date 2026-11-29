@@ -20,3 +20,7 @@ fortsätta som intraprenad och rapporterar årligen till nämnden.
 - 2023-04-19 · beslut · Nämnden för Förskola & Grundskola beslutade att Åsa Gård intraprenadområde upphör 1 juli 2023 och bad förvaltningen förbereda en ansökan för förskolorna. · [Förskola & Grundskola protokoll § 58](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2023/2023-04-19/protokoll-forskola-grundskola-protokoll-2023-04-19-45-50-52-60.html#sida-17) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2023/2023-04-19/handlingar.html#sida-139)
 - 2020-12-16 · beslut · Nämnden för Förskola & Grundskola godkände att Åsa Gårds pedagogiska enheter drivs som intraprenad från 1 januari 2021. · [Förskola & Grundskola protokoll § 135](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2020/2020-12-16/protokoll.html#sida-17) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2020/2020-12-16/handlingar.html#sida-80)
 - 2016-01-20 · info · Arbetsutskottet för Förskola & Grundskola fick en ansökan från Åsa Gårdsskola om att drivas som intraprenad. · [Förskola & Grundskola AU protokoll § 7](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg-au/2016/2016-01-20/protokoll.html#sida-10)
+
+## Tycka till
+
+- 2026-12-09 · vantas · Nämnden för Förskola & Grundskola väntas godkänna intraprenadrapporten; arbetsutskottet har föreslagit beslutet, och datumet är nämndens nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)

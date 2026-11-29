@@ -11,8 +11,8 @@ bebyggda verksamhetstomter. Detaljplanen (BN-2020-00024) fick laga kraft den 23
 september 2023, och genomförandet pågår med allmän plats, VA och markförberedelser.
 Kommunen har sålt Gjutaren 1 till Riksbyggen och hållit en markanvisningstävling
 för småhus (KS-2026-00174). Den planerade skolan i kvarteret Liljan är ett eget
-ärende. Arbetsutskottets beslut 2026-11-10 om ett tillägg till
-genomförandeavtalet finns inte i poolen än.
+ärende. Kommunstyrelsen föreslog i november 2026 att fullmäktige godkänner
+ett tillägg till genomförandeavtalet.
 
 ## Händelser
 
