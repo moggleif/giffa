@@ -11,11 +11,12 @@ bebyggda verksamhetstomter. Detaljplanen (BN-2020-00024) fick laga kraft den 23
 september 2023, och genomförandet pågår med allmän plats, VA och markförberedelser.
 Kommunen har sålt Gjutaren 1 till Riksbyggen och hållit en markanvisningstävling
 för småhus (KS-2026-00174). Den planerade skolan i kvarteret Liljan är ett eget
-ärende. Arbetsutskottets beslut 2026-11-10 om ett tillägg till
-genomförandeavtalet finns inte i poolen än.
+ärende. Kommunstyrelsen föreslog i november 2026 att fullmäktige godkänner
+ett tillägg till genomförandeavtalet.
 
 ## Händelser
 
+- 2026-11-24 · forslag · Kommunstyrelsen föreslog att kommunfullmäktige godkänner tillägget till genomförandeavtalet, genom vilket JM AB träder in som part för Kungsbacka Gjutaren 6. · [KS protokoll § 276](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/protokoll.html#sida-42) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-394)
 - 2026-11-10 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunfullmäktige godkänner tillägget till genomförandeavtalet, genom vilket JM AB träder in som part för Kungsbacka Gjutaren 6. · [KSAU protokoll § 348](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-10/protokoll.html#sida-15) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-10/handlingar.html#sida-260)
 - 2026-08-25 · beslut · Kommunstyrelsen godkände utvärderingen av anbuden i markanvisningstävlingen för småhus och utsåg en vinnare. · [KS protokoll § 180](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-08-25/protokoll-kommunstyrelsen-protokoll-2026-08-25-179-180.html#sida-5)
 - 2026-02-17 · beslut · Kommunstyrelsen godkände inbjudan till markanvisningstävling för småhus inom kvarteret, med parkeringstalet 1,3. · [KS protokoll § 35](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-02-17/protokoll.html#sida-18) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-02-17/handlingar.html#sida-165)
@@ -31,4 +32,4 @@ genomförandeavtalet finns inte i poolen än.
 
 ## Tycka till
 
-- 2026-11-24 · beslut · Kommunstyrelsen ska ta ställning till tillägget till genomförandeavtalet, med förslag till beslut i kommunfullmäktige. · [KS kallelse, punkt 26](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-394)
+- 2026-12-08 · vantas · Kommunfullmäktige väntas besluta om tillägget till genomförandeavtalet; kommunstyrelsen har föreslagit beslutet, och datumet är fullmäktiges nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
