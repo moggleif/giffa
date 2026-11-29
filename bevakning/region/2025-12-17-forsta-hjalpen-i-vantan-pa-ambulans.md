@@ -20,9 +20,6 @@ halländska räddningstjänsterna i december 2025.
 
 ## Händelser
 
+- 2026-11-25 · forslag · Avtalet för Kungsbacka stod på kallelsen till regionstyrelsen; protokollet fanns inte i regionhalland än. · [RS kallelse punkt 16](https://moggleif.github.io/regionhalland/regionhalland/rs/2026/2026-11-25/kallelse.html#sida-1) · Handlingar: [Beslutsförslaget](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/rs/2026/2026-11-25/bilaga-beslut-om-samverkansavtal-avseende-forsta-hjalpen-i-vantan-pa-ambulans-ivpa-for.md)
 - 2026-11-11 · forslag · Driftnämnden Ambulans, diagnostik och hälsa skickade förslaget till avtal med Räddningstjänsten Storgöteborg till regionstyrelsen. · [Ambulans, diagnostik och hälsa protokoll § 69](https://moggleif.github.io/regionhalland/regionhalland/ambulans/2026/2026-11-11/protokoll.html#sida-9) · Handlingar: [Förslag till samverkansavtal](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/rs/2026/2026-11-25/bilaga-forslag-samverkansavtal-ivpa-kungsbacka.md)
 - 2025-12-17 · info · Regionstyrelsen godkände nya avtal med räddningstjänsterna i Halmstad, Hylte, Laholm, Falkenberg och Varberg; avtalet för Kungsbacka var inte färdigförhandlat. · [RS protokoll § 211](https://moggleif.github.io/regionhalland/regionhalland/rs/2025/2025-12-17/protokoll.html#sida-18)
-
-## Tycka till
-
-- 2026-11-25 · beslut · Regionstyrelsen ska besluta om avtalet för Kungsbacka. · [RS kallelse punkt 16](https://moggleif.github.io/regionhalland/regionhalland/rs/2026/2026-11-25/kallelse.html#sida-10) · Handlingar: [Beslutsförslaget](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/rs/2026/2026-11-25/bilaga-beslut-om-samverkansavtal-avseende-forsta-hjalpen-i-vantan-pa-ambulans-ivpa-for.md)

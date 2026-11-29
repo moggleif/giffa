@@ -9,12 +9,13 @@ status: beslutat
 Detaljplanen för bostäder och förskola inom Stockalid 1:4 och 1:39 i Kläppa,
 nordöstra Åsa, började med ett planbesked 2014 och antogs av byggnadsnämnden
 i januari 2022. Stockalids förskola fick bygglov 2023. Den ena av de två
-exploatörerna har sålt sin fastighet med tillträde 1 december 2026, och den
-nya ägaren föreslås träda in i exploateringsavtalet; kommunstyrelsen har
-inte beslutat än.
+exploatörerna har sålt sin fastighet med tillträde 1 december 2026, och
+kommunstyrelsen godkände i november 2026 att den nya ägaren träder in i
+exploateringsavtalet.
 
 ## Händelser
 
+- 2026-11-24 · beslut · Kommunstyrelsen godkände att Torps Gård Flerfamiljshus AB träder in som part i exploateringsavtalet i stället för Nordr Villatomter AB. · [KS protokoll § 259](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/protokoll.html#sida-18) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-70)
 - 2026-11-03 · forslag · Kommunstyrelsens arbetsutskott föreslog att Torps Gård Flerfamiljshus AB träder in som part i exploateringsavtalet i stället för Nordr Villatomter AB. · [KSAU protokoll § 329](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-03/protokoll.html#sida-10) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-03/handlingar.html#sida-143)
 - 2024-05-16 · info · Byggnadsnämnden återremitterade en bygglovsansökan för 16 kedjehus och 3 parhus på Stockalid 1:4 för komplettering. · [Byggnadsnämnden protokoll § 122](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2024/2024-05-16/protokoll-byggnadsnamndens-protokoll-2024-05-16-108-116-118-126.html#sida-21)
 - 2023-06-08 · bygge · Byggnadsnämndens arbetsutskott beviljade bygglov för nybyggnad av förskola på Stockalid 1:4 och 1:39. · [Byggnadsnämndens AU protokoll § 165](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2023/2023-06-08/protokoll.html#sida-18)
@@ -27,7 +28,3 @@ inte beslutat än.
 - 2019-08-15 · samrad · Byggnadsnämnden godkände samrådshandlingen för detaljplanen för bostäder och förskola inom Stockalid 1:4 och 1:39. · [Byggnadsnämnden protokoll § 278](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2019/2019-08-15/protokoll.html#sida-15)
 - 2019-01-10 · forslag · Byggnadsnämndens arbetsutskott gav samhällsbyggnadskontoret uppdrag att upprätta förslag till detaljplan för upp till 70 bostäder och en förskola med sex avdelningar inom Stockalid 1:4 och 1:39. · [Bygg-AU protokoll § 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2019/2019-01-10/protokoll.html#sida-7)
 - 2014-03-18 · forslag · Kommunstyrelsen gav förvaltningen i uppdrag att upprätta förslag till planprogram för bostäder inom Stockalid 1:4, efter en förfrågan från 2012. · [KS protokoll § 55](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2014/2014-03-18/protokoll.html#sida-19) · Handlingar: [Planprogrammet för Stockalid och Kläppa](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2022/2022-02-22/handlingar-bostader-och-forskola-i-stockalid-planprogram-stockalid-klappa.html)
-
-## Tycka till
-
-- 2026-11-24 · beslut · Kommunstyrelsen ska besluta om att Torps Gård Flerfamiljshus AB träder in som part i exploateringsavtalet i stället för Nordr Villatomter AB. · [KS kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-70)

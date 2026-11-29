@@ -11,12 +11,12 @@ från 2013 planlagd för hotell och konferens, med skydd för byggnadernas
 exteriör och den parkliknande trädgården. Huvudbyggnaden är klassad B i
 Riksantikvarieämbetets bebyggelseregister. Begäran om planbesked gällde
 12–18 lägenheter i de befintliga byggnaderna. Kommunstyrelsen sade ja 2025 och
-godkände en projektbeställning 2026. Byggnadsnämndens beslut om
-planuppdraget står på kallelsen till sammanträdet 2026-11-19.
+godkände en projektbeställning 2026. Byggnadsnämnden gav uppdrag om
+detaljplan och samråd 2026-11-19.
 
 ## Händelser
 
-- 2026-11-19 · forslag · Arbetsutskottets förslag om uppdraget för detaljplanen och om samråd stod på kallelsen till byggnadsnämnden; protokollet fanns inte i kommunhandlingar än. · [Byggnadsnämnden kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/handlingar.html#sida-83), [Projektbeställning](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/handlingar.html#sida-85)
+- 2026-11-19 · forslag · Byggnadsnämnden gav samhällsbyggnadskontoret uppdrag att upprätta detaljplan för bostäder inom Lyngås 3:3 och att genomföra samråd. · [Byggnadsnämnden protokoll § 171](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/protokoll.html#sida-13) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/handlingar.html#sida-83), [Projektbeställning](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/handlingar.html#sida-85)
 - 2026-10-27 · forslag · Byggnadsnämndens arbetsutskott föreslog uppdrag att upprätta detaljplan för bostäder inom Lyngås 3:3 och genomföra samråd. · [Byggnadsnämndens AU protokoll § 177](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-10-27/protokoll.html#sida-9) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-10-27/handlingar.html#sida-28), [Projektbeställningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-10-27/handlingar.html#sida-30)
 - 2026-10-20 · forslag · Kommunstyrelsen godkände projektbeställningen (projekt effektpaket) och överlämnade planarbetet till byggnadsnämnden. · [KS protokoll § 225](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-10-20/protokoll-kommunstyrelsen-protokoll-2026-10-20-213-249.html#sida-24) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-10-20/handlingar.html#sida-166)
 - 2026-10-06 · forslag · Kommunstyrelsens arbetsutskott föreslog att projektbeställningen godkänns. · [KSAU protokoll § 300](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-10-06/protokoll.html#sida-27) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-10-06/handlingar.html#sida-293)
