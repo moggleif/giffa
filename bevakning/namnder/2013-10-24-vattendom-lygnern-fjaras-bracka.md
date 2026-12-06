@@ -23,7 +23,7 @@ källorna, så kopplingen är osäker.
 - Kommunen ansöker om att få ta ut ytterligare 150 liter per sekund ur Lygnern, 4 745 000 kubikmeter per år, utöver de 150 liter per sekund som dagens vattendom tillåter. · [Miljökonsekvensbeskrivningen, sammanfattningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-230)
 - En ny intagsanordning och intagsledning anläggs i Bräckaviken i västra delen av Lygnern. · [Miljökonsekvensbeskrivningen, sammanfattningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-230)
 - Ett villkor ska begränsa uttaget när tillrinningen är låg; med det bedömer miljökonsekvensbeskrivningen påverkan på nivåerna i Lygnern och flödet i Rolfsån som obetydlig. · [Miljökonsekvensbeskrivningen, sammanfattningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-230)
-- Kommunstyrelsens förvaltning föreslår att kommunen inte har något att erinra mot ansökan, eftersom andra vattenförekomster med tillräcklig kapacitet saknas i närområdet. · [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-225)
+- Kommunstyrelsens förvaltning bedömer ansökan som av största betydelse för vattenförsörjningen, eftersom andra vattenförekomster med tillräcklig kapacitet saknas i närområdet, och föreslår att kommunen inte har något att erinra, eftersom ansökan har anpassats under processen. · [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-225)
 
 ## Händelser
 
