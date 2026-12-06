@@ -2,7 +2,7 @@
 rubrik: Planbesked för bostäder inom del av Spårhaga 2:3 och 2:139
 ort: Kullavik
 organ: Kommunstyrelsen
-diarienummer: KS-2024-00503
+diarienummer: KS-2024-00503, KS-2026-00716
 status: pågår
 ---
 
@@ -12,8 +12,16 @@ angöring från Ekekullsvägen och Timmeråsvägen. Kommunstyrelsens förvaltnin
 föreslog ja, men arbetsutskottet föreslog nej, eftersom flera
 exploateringsprojekt pågår i närheten och bebyggelsen där bör ha mer
 småhuskaraktär. Något beslut i kommunstyrelsen syns inte i protokollen i
-poolen, så utgången är okänd.
+poolen, så utgången är okänd. Begäran prövas på nytt 2026, nu för cirka 70
+bostäder i två etapper, och förvaltningen föreslår åter ja; samtidigt
+föreslås att uppdraget från 2015 om bostadsplanering inom Spårhaga 2:139
+upphävs.
 
 ## Händelser
 
+- 2026-12-01 · forslag · Planbeskedet stod på kallelsen till kommunstyrelsens arbetsutskott, med förslag om besked att kommunen avser att inleda detaljplanläggning för småhus och mindre flerbostadshus; protokollet fanns inte i kungsbackakommun än. · [KSAU kallelse, punkt 4](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-323)
 - 2024-11-12 · forslag · Kommunstyrelsens arbetsutskott föreslog, mot förvaltningens förslag, att kommunen inte inleder detaljplanläggning för bostäder inom del av Spårhaga 2:3 och 2:139. · [KSAU protokoll § 328](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2024/2024-11-12/protokoll.html#sida-23) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2024/2024-11-12/handlingar.html#sida-361), [Orienteringskartan (PDF)](https://kungsbacka.se/download/18.687e3942192fee121352cb6b/1731079107695/Kommunstyrelsens%20arbetsutskott%20handlingar%202024-11-12.pdf#page=365)
+
+## Tycka till
+
+- 2026-12-15 · vantas · Kommunstyrelsen väntas besluta om planbeskedet; förslaget stod på arbetsutskottets kallelse 1 december, och datumet är kommunstyrelsens nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)

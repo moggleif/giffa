@@ -27,3 +27,7 @@ planerna.
 - 2024-03-28 · samrad · Driftnämnden Kollektivtrafik skickade planen för 2025 på remiss till de halländska kommunerna. · [Kollektivtrafik protokoll § 15](https://moggleif.github.io/regionhalland/regionhalland/kollektivtrafik/2024/2024-03-28/protokoll.html#sida-9)
 - 2023-09-07 · beslut · Driftnämnden Kollektivtrafik antog kollektivtrafikplanen för 2024 med utblick 2025–2026. · [Kollektivtrafik protokoll § 56](https://moggleif.github.io/regionhalland/regionhalland/kollektivtrafik/2023/2023-09-07/protokoll.html#sida-6)
 - 2023-03-30 · samrad · Driftnämnden Kollektivtrafik skickade planen för 2024 på remiss till de halländska kommunerna. · [Kollektivtrafik protokoll § 26](https://moggleif.github.io/regionhalland/regionhalland/kollektivtrafik/2023/2023-03-30/protokoll.html#sida-8)
+
+## Tycka till
+
+- 2026-12-07 · beslut · Driftnämnden Kollektivtrafik ska informeras om hur kollektivtrafikplanen för 2028 med utblick 2029–2032 tas fram. Enligt beslutsförslaget förs dialoger med de halländska kommunerna under hösten, en remissversion kommer i slutet av mars och nämnden tar ställning till det slutliga förslaget i september. · [Kollektivtrafik kallelse, punkt 6](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/kollektivtrafik/2026/2026-12-07/bilaga-kallelse-dnkt-2026-12-07pdf.md) · Handlingar: [Beslutsförslaget](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/kollektivtrafik/2026/2026-12-07/bilaga-beslutsforslag-infor-framtagande-av-kollektivtrafikplan-2028-med-utblick-2029.md)
