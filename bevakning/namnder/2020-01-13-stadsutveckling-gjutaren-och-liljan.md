@@ -32,4 +32,4 @@ ett tillägg till genomförandeavtalet.
 
 ## Tycka till
 
-- 2026-12-08 · vantas · Kommunfullmäktige väntas besluta om tillägget till genomförandeavtalet; kommunstyrelsen har föreslagit beslutet, och datumet är fullmäktiges nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-08 · beslut · Kommunfullmäktige ska besluta om tillägget till genomförandeavtalet. · [KF kallelse, punkt 55](https://moggleif.github.io/kungsbackakommun/kungsbacka/kf/2026/2026-12-08/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/kf/2026/2026-12-08/handlingar.html#sida-246)

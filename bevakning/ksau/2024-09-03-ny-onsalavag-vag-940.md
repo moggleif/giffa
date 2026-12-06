@@ -2,7 +2,7 @@
 rubrik: Ny Onsalaväg och nuvarande väg 940
 ort: Onsala
 organ: Kommunstyrelsen
-diarienummer: KS-2025-00262, KS-2026-00185, TE-2026-00174, TE-2026-00215
+diarienummer: KS-2025-00262, KS-2026-00185, KS-2026-00835, TE-2026-00174, TE-2026-00215
 status: pågår
 ---
 
@@ -14,6 +14,7 @@ en restriktiv hållning till nya bostäder i Onsala i väntan på vägen. När v
 
 ## Händelser
 
+- 2026-12-01 · info · Kommunstyrelsens arbetsutskott skulle stämma av övertagandet av gamla Onsalavägen tillsammans med nämnden för Tekniks arbetsutskott; protokollet fanns inte i kungsbackakommun än. · [KSAU kallelse, punkt 5](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/kallelse.html#sida-2)
 - 2026-06-17 · beslut · Regionfullmäktige fastställde den regionala infrastrukturplanen 2026–2037, med 600 miljoner kronor till en cirka sju kilometer ny väg 940 utanför Onsala samhälle, från Rösan till Forsbäck. · [RF protokoll § 82](https://moggleif.github.io/regionhalland/regionhalland/rf/2026/2026-06-17/protokoll.html#sida-32) · Handlingar: [Infrastrukturplanen s. 21](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/rf/2026/2026-06-17/bilaga-regional-infrastrukturplan-halland-2026-2037.md)
 - 2026-03-18 · info · Nämnden för Teknik informerades om uppstarten av kommunens arbete kopplat till Onsalavägen, och avslog ett initiativ från (S) om att kalla den nya vägen Onsalaleden. · [Teknik protokoll § 31–32](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-03-18/protokoll.html#sida-8)
 - 2026-03-10 · info · Kommunstyrelsens arbetsutskott informerades om hur den nya Onsalavägen kan påverka bebyggelseutvecklingen i Onsala. · [KSAU protokoll § 95](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-03-10/protokoll.html#sida-7)
