@@ -22,4 +22,4 @@ framgår inte uttryckligen, så kopplingen är osäker.
 
 ## Tycka till
 
-- 2026-12-16 · vantas · Nämnden för Teknik väntas besluta om fördelningen av investeringsmedlen 2027 mellan underportföljerna; arbetsutskottet har föreslagit beslutet, och datumet är nämndens nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-16 · beslut · Nämnden för Teknik ska besluta om fördelningen av investeringsmedlen 2027 mellan underportföljerna. · [Teknik kallelse, punkt 6](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-2)

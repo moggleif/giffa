@@ -17,6 +17,7 @@ föreslogs få avslag 2017 men beviljades 2024.
 
 ## Händelser
 
+- 2026-12-08 · info · Kommunstyrelsens arbetsutskott stämde av planprogrammet för Åsa station. Enligt tidplanen ska planprogrammet upp för beslut i kommunstyrelsen i juni 2027. · [KSAU protokoll § 394](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-08/protokoll.html#sida-23)
 - 2026-03-03 · info · Kommunstyrelsens arbetsutskott informerades om planprogram Åsa station. · [KSAU protokoll § 87](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-03-03/protokoll.html#sida-23)
 - 2025-08-26 · forslag · Kommunstyrelsen godkände projektbeställning gällande Planprogram för Åsa station i Åsa, daterad 2025-06-11. · [KS protokoll § 161](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-08-26/protokoll.html#sida-16) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-08-26/handlingar.html#sida-146), [Projektbeställningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-08-26/handlingar.html#sida-148)
 - 2025-06-10 · info · Kommunstyrelsens arbetsutskott informerades om arbetet med planprogram Åsa station. · [KSAU protokoll § 198](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2025/2025-06-10/protokoll.html#sida-24)

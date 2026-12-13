@@ -27,7 +27,7 @@ källorna, så kopplingen är osäker.
 
 ## Händelser
 
-- 2026-12-01 · forslag · Kommunens yttrande till mark- och miljödomstolen stod på kallelsen till kommunstyrelsens arbetsutskott, med förslag att kommunstyrelsen antar det; protokollet fanns inte i kungsbackakommun än. · [KSAU kallelse, punkt 2](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-224), [Yttrandet](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-226), [Miljökonsekvensbeskrivningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-228)
+- 2026-12-01 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunstyrelsen antar yttrandet och skickar det till mark- och miljödomstolen. · [KSAU protokoll § 373](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/protokoll.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-224), [Yttrandet](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-226), [Miljökonsekvensbeskrivningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-228)
 - 2026-11-29 · samrad · Mark- och miljödomstolen kungjorde kommunens ansökan om ökat vattenuttag ur Lygnern, mål M 2412-24; synpunkter skulle lämnas senast 3 december 2026. · [Kungörelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-227)
 - 2025-11-19 · info · Nämnden för Teknik noterade att Göteborgs Stad sagt upp avtalet om dricksvattenkomplement, med hänvisning till osäkerheten i väntan på besked i vattendomen för Lygnern. · [Teknik protokoll § 126](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-11-19/protokoll-namnden-for-teknik-protokoll-2025-11-19.html#sida-16) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-11-19/handlingar.html#sida-571)
 - 2023-10-18 · info · Nämnden för Teknik informerades om det pågående samrådet om ökat uttag från Lygnern. · [Teknik protokoll § 110](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2023/2023-10-18/protokoll-namnden-for-teknik-protokoll-2023-10-18.html#sida-16)
@@ -40,7 +40,7 @@ källorna, så kopplingen är osäker.
 
 ## Tycka till
 
-- 2026-12-15 · vantas · Kommunstyrelsen väntas besluta om yttrandet; förslaget stod på arbetsutskottets kallelse 1 december, och datumet är kommunstyrelsens nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om att anta yttrandet till mark- och miljödomstolen. · [KS kallelse, punkt 16](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-854)
 
 ## I media och debatt
 

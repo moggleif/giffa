@@ -16,6 +16,7 @@ ett tillägg till genomförandeavtalet.
 
 ## Händelser
 
+- 2026-12-08 · info · Kommunstyrelsens arbetsutskott stämde av marköverlåtelseavtalen för Gjutaren/Liljan och Aranäs 4, som förhandlas sedan kommunstyrelsen beslutade om markanvisning i augusti 2026. · [KSAU protokoll § 395](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-08/protokoll.html#sida-24)
 - 2026-11-24 · forslag · Kommunstyrelsen föreslog att kommunfullmäktige godkänner tillägget till genomförandeavtalet, genom vilket JM AB träder in som part för Kungsbacka Gjutaren 6. · [KS protokoll § 276](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/protokoll.html#sida-42) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-394)
 - 2026-11-10 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunfullmäktige godkänner tillägget till genomförandeavtalet, genom vilket JM AB träder in som part för Kungsbacka Gjutaren 6. · [KSAU protokoll § 348](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-10/protokoll.html#sida-15) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-10/handlingar.html#sida-260)
 - 2026-08-25 · beslut · Kommunstyrelsen godkände utvärderingen av anbuden i markanvisningstävlingen för småhus och utsåg en vinnare. · [KS protokoll § 180](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-08-25/protokoll-kommunstyrelsen-protokoll-2026-08-25-179-180.html#sida-5)
