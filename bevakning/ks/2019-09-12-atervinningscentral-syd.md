@@ -13,11 +13,11 @@ blir någon tillfällig återvinningscentral under tiden.
 
 ## Förslaget i korthet
 
-- Ingen tillfällig återvinningscentral: invånarna hänvisas till Klovsten (26 km från Frillesås), Barnamossen (30 km) eller Veddige i Varbergs kommun (18 km). · [Tjänsteskrivelsen s. 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
-- Frillesås ÅVC hade 21 716 besök 2025. Klovsten är redan hårt belastad. · [Tjänsteskrivelsen s. 3–4](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
-- Utan återvinningscentral i södra Kungsbacka i 1,5–2 år, vid överklaganden 3 år eller längre. · [Tjänsteskrivelsen s. 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
-- En tillfällig återvinningscentral skulle kosta cirka 7 miljoner kronor; driften i Frillesås kostade 5,3 miljoner kronor 2025. · [Tjänsteskrivelsen s. 4](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-62)
-- Förvaltningens nackdelar med förslaget: försämrad service, köer och olycksrisk på Klovsten, längre bilresor och risk för missnöje. · [Tjänsteskrivelsen s. 5–6](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-63)
+- Ingen tillfällig återvinningscentral: invånarna hänvisas till Klovsten (26 km från Frillesås), Barnamossen (30 km) eller Veddige i Varbergs kommun (18 km). · [Tjänsteskrivelsen 2026-05-25 s. 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
+- Frillesås ÅVC hade 21 716 besök 2025. Klovsten är redan hårt belastad. · [Tjänsteskrivelsen 2026-05-25 s. 3–4](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
+- Tiden tills en ny anläggning i Åsa kan stå klar: ca 1,5–2 år, vid överklaganden upp till 3 år eller längre. · [Tjänsteskrivelsen 2026-05-25 s. 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-61)
+- En tillfällig återvinningscentral kostar cirka 7 miljoner kronor, och tillfartsväg och flytt från Frillesås tillkommer. · [Tjänsteskrivelsen 2026-05-25 s. 4](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-62)
+- Förvaltningens fördelar med att inte anlägga: ingen kostnad för en tillfällig ÅVC och fokus på den permanenta. Nackdelar: försämrad service, ökad belastning och arbetsmiljörisker, risk för missnöje och miljöpåverkan. · [Tjänsteskrivelsen 2026-05-25 s. 5–6](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-63)
 
 ## Händelser
 
