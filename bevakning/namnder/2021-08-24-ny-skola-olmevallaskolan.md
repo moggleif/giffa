@@ -15,6 +15,7 @@ skuggar grannfastigheten.
 
 ## Händelser
 
+- 2026-12-10 · info · Nämnden för Service informerades om läget i bygget av Ölmevallaskolan, bland andra pågående projekt. · [Service protokoll § 109](https://moggleif.github.io/kungsbackakommun/kungsbacka/service/2026/2026-12-10/protokoll.html#sida-8)
 - 2026-11-19 · beslut · Byggnadsnämnden beviljade bygglov för nybyggnad av skola på Åsa 5:246, med villkoret att de förorenade delarna av fastigheten saneras. · [Byggnadsnämnden protokoll § 175](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-11-19/protokoll.html#sida-27)
 - 2026-10-13 · forslag · Byggnadsnämndens arbetsutskott föreslog att byggnadsnämnden beviljar bygglov för nybyggnad av skola på Åsa 5:246. · [Byggnadsnämndens AU protokoll § 170](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-10-13/protokoll-byggnadsnamndens-arbetsutskott-protokoll-2026-10-13-155-156-158-171.html#sida-53)
 - 2026-01-22 · info · Byggnadsnämnden informerades om kommande bygglovsansökan för Ölmevallaskolan. · [Byggnadsnämnden protokoll § 4](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg/2026/2026-01-22/protokoll-byggnadsnamndens-protokoll-2026-01-22-1-11-13-19.html#sida-8)

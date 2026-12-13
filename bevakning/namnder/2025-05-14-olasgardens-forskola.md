@@ -25,4 +25,4 @@ halvåret 2026.
 
 ## Tycka till
 
-- 2026-12-09 · vantas · Nämnden för Förskola & Grundskola väntas ta del av utvärderingen; arbetsutskottet har föreslagit beslutet, och datumet är nämndens nästa sammanträde. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-10 · beslut · Nämnden för Förskola & Grundskola skulle ta del av utvärderingen av Olasgårdens förskola; protokollet fanns inte i kungsbackakommun än. · [FG kallelse, punkt 8](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/handlingar.html#sida-90)

@@ -16,6 +16,13 @@ reservationer från S, SD, MP och V, och godkände projektbeställningen 2026
 med ändringar mot mer småskalighet. I november 2026 godkände kommunstyrelsen
 ett principavtal med exploatören.
 
+## Förslaget i korthet
+
+- Bostäder huvudsakligen i småhus och till viss del i småskaliga flerbostadshus. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-1)
+- Dagligvaruhandel, förskola och aktivitetshus. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-1)
+- Trädgårdsstadskaraktär, där småskalighet, grönska och gemensamma gårdar spelar en viktig roll. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-1)
+- Planområdet är cirka 20 hektar, mestadels åkermark med några skogsklädda bergsknallar. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-1)
+
 ## Händelser
 
 - 2026-11-24 · beslut · Kommunstyrelsen godkände principavtalet med Vallda 20:3 Fastigheter AB om detaljplanen. Miljöpartiets ledamot yrkade avslag; kommunstyrelsen biföll arbetsutskottets förslag. · [KS protokoll § 260](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/protokoll.html#sida-20) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-11-24/handlingar.html#sida-76)
@@ -26,6 +33,10 @@ ett principavtal med exploatören.
 - 2024-03-19 · beslut · Kommunstyrelsen lämnade positivt planbesked för Vallda 20:3, Bröndome 1:2 och del av Vallda 20:59. S, SD, MP och V reserverade sig. · [KS protokoll § 76](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2024/2024-03-19/protokoll.html#sida-16) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2024/2024-03-19/handlingar.html#sida-156), [Orienteringskartan (PDF)](https://kungsbacka.se/download/18.29e29ba018df2c6344728d60/1710401473176/Kommunstyrelsen%20handlingar%202024-03-19.pdf#page=186)
 - 2024-03-05 · forslag · Kommunstyrelsens arbetsutskott föreslog positivt planbesked. · [KSAU protokoll § 82](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2024/2024-03-05/protokoll.html#sida-14) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2024/2024-03-05/handlingar.html#sida-171), [Orienteringskartan (PDF)](https://kungsbacka.se/download/18.140067f618df28c756f2db0/1709282169989/Kommunstyrelsens%20arbetsutskott%20handlingar%202024-03-05.pdf#page=201)
 - 2024-02-27 · info · Kommunstyrelsens arbetsutskott fick information om begäran om planbesked och hur den stämmer med översiktsplanens inriktning för Vallda. · [KSAU protokoll § 70](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2024/2024-02-27/protokoll.html#sida-17)
+
+## Tycka till
+
+- 2026-12-14 · beslut · Samrådet står på kallelsen till byggnadsnämndens arbetsutskott, med förslag att byggnadsnämnden godkänner samrådshandlingarna och ger samhällsbyggnadskontoret i uppdrag att genomföra samråd. · [Byggnadsnämndens AU kallelse, punkt 4](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/kallelse.html#sida-1) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-1), [Planbeskrivningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-4)
 
 ## I media och debatt
 

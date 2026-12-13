@@ -21,4 +21,4 @@ industri och kontor som tillåts i dag.
 
 ## Tycka till
 
-- 2026-12-15 · vantas · Kommunstyrelsen väntas besluta om projektbeställningen; arbetsutskottet har föreslagit beslutet, och datumet är kommunstyrelsens nästa sammanträde efter 24 november. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om projektbeställningen och om att lämna över till byggnadsnämnden att upprätta detaljplanen. · [KS kallelse, punkt 13](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-774)

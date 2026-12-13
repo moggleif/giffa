@@ -19,4 +19,4 @@ arbetsutskott föreslog i november 2026 ett tioårigt arrendeavtal.
 
 ## Tycka till
 
-- 2026-12-15 · vantas · Kommunstyrelsen väntas besluta om arrendeavtalet; arbetsutskottet har föreslagit beslutet, och datumet är kommunstyrelsens nästa sammanträde efter 24 november. · [Kommunhandlingars kalender](https://github.com/moggleif/kommunhandlingar/blob/main/kalender/kungsbacka.csv)
+- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om arrendeavtalet för Onsala Bollklubb på del av Dannebacka 2:18. · [KS kallelse, punkt 11](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-753)

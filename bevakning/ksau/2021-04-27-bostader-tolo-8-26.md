@@ -15,6 +15,13 @@ hänvisar till ett positivt planbesked i maj 2021; kopplingen är därför osäk
 Källan skriver "i Kungsbacka stad". Kommunstyrelsens
 diarienummer är KS-2021-00656, och principavtalet har KS-2026-00258.
 
+## Förslaget i korthet
+
+- Cirka 210–220 bostäder i flerbostadshus och småhus i olika upplåtelseformer. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-87)
+- Bostäder med särskild service och ett trygghetsboende. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-87)
+- Området är drygt 4,1 hektar, till stor del brukad åkermark och skogsmark, och ingår delvis i Tölöbergs naturområde. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-87)
+- Ingen miljökonsekvensbeskrivning; undersökningen fann att planen inte innebär betydande miljöpåverkan. · [Tjänsteskrivelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-87)
+
 ## Händelser
 
 - 2026-10-13 · info · Byggnadsnämndens arbetsutskott informerades om att detaljplanen inom kort planeras gå ut på samråd. · [Bygg-AU protokoll § 158](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-10-13/protokoll-byggnadsnamndens-arbetsutskott-protokoll-2026-10-13-155-156-158-171.html#sida-6)
@@ -24,3 +31,7 @@ diarienummer är KS-2021-00656, och principavtalet har KS-2026-00258.
 - 2025-04-08 · info · Kommunstyrelsens arbetsutskott stämde av inför beslutet om projektbeställning. · [KSAU protokoll § 126](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2025/2025-04-08/protokoll.html#sida-23)
 - 2021-05-25 · beslut · Kommunstyrelsen gav positivt planbesked för bostäder inom del av Tölö 8:11 och uppdrog åt kommundirektören att ta fram en projektbeställning, som också ska möjliggöra trygghetsboende och ägarlägenheter. · [KS protokoll § 142](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2021/2021-05-25/protokoll.html#sida-21) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2021/2021-05-25/handlingar.html#sida-150)
 - 2021-04-27 · forslag · Kommunstyrelsens arbetsutskott föreslog positivt planbesked för 250–300 bostäder inom del av Tölö 8:11. · [KSAU protokoll § 159](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2021/2021-04-27/protokoll.html#sida-4) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2021/2021-04-27/handlingar.html#sida-1)
+
+## Tycka till
+
+- 2026-12-14 · beslut · Samrådet står på kallelsen till byggnadsnämndens arbetsutskott, med förslag att byggnadsnämnden godkänner samrådshandlingarna och ger samhällsbyggnadskontoret i uppdrag att genomföra samråd. · [Byggnadsnämndens AU kallelse, punkt 5](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-87), [Planbeskrivningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/handlingar.html#sida-91)
