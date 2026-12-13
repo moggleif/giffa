@@ -1,7 +1,7 @@
 ---
 rubrik: Planändring till bostadsändamål inom Onsala-Kullen 1:12
 ort: Onsala
-organ: Byggnadsnämnden
+organ: Kommunstyrelsen
 diarienummer: KS12-00132/21, 2014-P005, KS-2026-00584
 status: pågår
 ---

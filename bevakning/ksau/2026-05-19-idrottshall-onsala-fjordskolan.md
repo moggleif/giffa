@@ -18,7 +18,7 @@ pågår 10 december 2026–10 januari 2027.
 
 - En ny idrottshall med fullmått för skolans och föreningslivets behov, och i övrigt ändamålsenliga skollokaler för Fjordskolan. · [Planbeskrivningen s. 2](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-idrottshall-vid-fjordskolan-planbeskrivning.html#sida-2)
 - Nockhöjden får bli 12 meter inom ett större område; i den sydvästra delen gäller fortsatt högst 7 meter. · [Planbeskrivningen s. 5](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-idrottshall-vid-fjordskolan-planbeskrivning.html#sida-5)
-- Bestämmelserna om byggnadshöjd, våningsantal och att bebyggelsen ska följa illustrationskartan tas bort, och den största bruttoarean ändras från dagens 7 000 kvadratmeter. · [Planbeskrivningen s. 5–6](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-idrottshall-vid-fjordskolan-planbeskrivning.html#sida-5)
+- Bestämmelserna om byggnadshöjd, våningsantal och att bebyggelsen ska följa illustrationskartan tas bort, och den största bruttoarean ändras från dagens 7 000 till 8 000 kvadratmeter. · [Planbeskrivningen s. 5–6](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-idrottshall-vid-fjordskolan-planbeskrivning.html#sida-5)
 - Planområdet är drygt 45 000 kvadratmeter av den kommunägda skolfastigheten. · [Planbeskrivningen s. 5](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-idrottshall-vid-fjordskolan-planbeskrivning.html#sida-5)
 
 ## Händelser

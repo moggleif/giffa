@@ -6,7 +6,7 @@ diarienummer: DN NSV260295
 status: pågår
 ---
 
-Närsjukvården Halland föreslår att Folktandvårdens allmäntandvård i Kungsbacka
+Folktandvården Halland föreslår att Folktandvårdens allmäntandvård i Kungsbacka
 kommun samlas till centrala Kungsbacka och Åsa och att utbudspunkten i Fjärås
 avvecklas. I norra Varberg samlas verksamheten i Väröbacka. Förändringarna ska
 genomföras vid olika tidpunkter beroende på lokalerna; tandregleringen påverkas
@@ -15,7 +15,7 @@ inte.
 ## Förslaget i korthet
 
 - Folktandvårdens utbud i Kungsbacka koncentreras till Åsa och centrala Kungsbacka. · [Beslutsförslaget s. 1](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/narsjukvard/2026/2026-12-16/bilaga-beslutsforslag-inriktningsbeslut-for-folktandvarden-hallands-norra-kliniker.md)
-- Utbudspunkterna i Fjärås och Bua avvecklas enligt en tidplan daterad 2026-11-10; enligt den flyttas Fjärås verksamhet till Kolla/centrala Kungsbacka. · [Tidplanen](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/narsjukvard/2026/2026-12-16/bilaga-bilaga-tidplan-for-utbudsforandring-2026-11-10.md)
+- Utbudspunkterna i Fjärås och Bua avvecklas enligt en tidplan daterad 2026-11-10; enligt den avvecklas Fjärås under tredje eller fjärde kvartalet 2029 och verksamheten flyttas till Kolla/centrala Kungsbacka. · [Tidplanen](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/narsjukvard/2026/2026-12-16/bilaga-bilaga-tidplan-for-utbudsforandring-2026-11-10.md)
 - Enligt förslaget bedöms Fjärås inte ge samma långsiktiga förutsättningar för service och kommunikationer som Åsa och centrala Kungsbacka, och patienter i Fjärås kan få längre resväg. · [Beslutsförslaget s. 4](https://github.com/moggleif/regionhalland/blob/main/data/regionhalland/narsjukvard/2026/2026-12-16/bilaga-beslutsforslag-inriktningsbeslut-for-folktandvarden-hallands-norra-kliniker.md)
 
 ## Händelser

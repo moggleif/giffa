@@ -16,7 +16,7 @@ Hede Fashion Outlet räknas till Hede.
 ## Förslaget i korthet
 
 - Den största sammanlagda byggnadsarean höjs från 40 till 70 procent av fastighetsarean inom egenskapsområdet. · [Planbeskrivningen s. 6](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-andring-av-detaljplan-hede-fashion-outlet-planbeskrivning.html#sida-6)
-- Syftet är fortsatt utveckling av verksamheten genom att använda befintlig byggrätt, när parkeringshuset byggs på parkeringsytan. · [Planbeskrivningen s. 5](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-andring-av-detaljplan-hede-fashion-outlet-planbeskrivning.html#sida-5)
+- Syftet är fortsatt utveckling av verksamheten genom att använda befintlig byggrätt, när parkeringshuset byggs på parkeringsytan. · [Planbeskrivningen s. 5–6](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-andring-av-detaljplan-hede-fashion-outlet-planbeskrivning.html#sida-5)
 - Bestämmelserna i TP 45C och TP 63 inom området ersätts i huvudsak av motsvarande nya; plank och reklamskyltar får sättas upp på prickmark. · [Planbeskrivningen s. 6](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-projekt/2026/2026-12-09/handlingar-andring-av-detaljplan-hede-fashion-outlet-planbeskrivning.html#sida-6)
 
 ## Händelser
