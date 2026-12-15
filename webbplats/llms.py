@@ -41,7 +41,8 @@ Indelningen står i [OMRADE.md]({repo}/blob/main/OMRADE.md).
 def llms(sajt: Sajt) -> str:
     agare = sajt.repo.rsplit("/", 2)[-2]
     systrar = "".join(syster(agare, *rad) for rad in SYSTRARNA)
-    return INLEDNING.format(repo=sajt.repo, sajten=webbplatsen(sajt.repo)) + "\n## Projektets andra sajter\n\n" + systrar
+    inledning = INLEDNING.format(repo=sajt.repo, sajten=webbplatsen(sajt.repo))
+    return inledning + "\n## Projektets andra sajter\n\n" + systrar
 
 
 def syster(agare: str, namn: str, rubrik: str, om: str) -> str:
