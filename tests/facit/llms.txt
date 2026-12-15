@@ -1,0 +1,27 @@
+# Giffå
+
+> Vad som föreslås, beslutas och byggs i Kungsbacka kommun, ort för ort:
+> kommunstyrelsen, nämnderna, bygglov, detaljplaner och Region Halland.
+> Varje ärende visar stegen och när man kan tycka till, med källan länkad.
+
+Sidorna är sammanställda med AI ur offentliga uppgifter. Ange källan till
+varje uppgift och be läsaren kontrollera mot den. Giffå återger och drar
+inga slutsatser.
+
+Varje ärende har en eller flera orter, och varje ort hör till en förening.
+Indelningen står i [OMRADE.md](https://github.com/agare/giffa/blob/main/OMRADE.md).
+
+## Ärendena
+
+- [Alla ärenden som JSON](arenden.json): status, orter, föreningar, händelser, tillfällen att tycka till och källor
+- [Formatet för ett ärende](https://github.com/agare/giffa/blob/main/bevakning/README.md): vad stegen och fälten betyder
+- [Ärendena som Markdown](https://github.com/agare/giffa/tree/main/bevakning): en fil per ärende
+- [Tycka till nu](index.html#tycka-till)
+- [Kommunstyrelsens nästa möte, punkt för punkt](ks-motet.html)
+- [Varifrån uppgifterna kommer](bevakar.html)
+
+## Projektets andra sajter
+
+- [Kungsbacka kommun](https://agare.github.io/kungsbackakommun/llms.txt): kommunens kallelser, handlingar och protokoll som Markdown, med index över dokument och paragrafer. Repo: https://github.com/agare/kungsbackakommun
+- [Region Halland](https://agare.github.io/regionhalland/llms.txt): regionens handlingar och protokoll i samma format. Repo: https://github.com/agare/regionhalland
+- [Kungsbacka i siffror](https://agare.github.io/politik/llms.txt): statistik om befolkning, skola och val, med siffrorna som JSON. Repo: https://github.com/agare/politik

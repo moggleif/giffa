@@ -1,4 +1,4 @@
-"""Krav: K9, K14, K18, K22, K28, K34 och K35 i KRAV.md. Test: tests/test_sidor.py.
+"""Krav: K9, K14, K18, K22, K28, K34, K35, K41 och K42 i KRAV.md. Test: tests/test_sidor.py.
 
 Det varje sida har gemensamt: huvudet, menyn, urvalet och sidfoten med
 länken till repot. Menyn följer den gemensamma menyns form (beslut 0013):
@@ -19,7 +19,7 @@ MENY = (
     ("Beslutat", (("beslutat.html", "Beslutat"), ("historik.html", "Historik"))),
     ("ks-motet.html", "KS-mötet"),
     ("sok.html", "Sök"),
-    ("bevakar.html", "Om"),
+    ("Om", (("bevakar.html", "Vad vi bevakar"), ("fraga-ai.html", "Fråga en AI"))),
 )
 
 AKTUELL = ' aria-current="page"'
@@ -121,9 +121,15 @@ def urvalslista(innehall: str) -> str:
     )
 
 
+def webbplatsen(repo: str) -> str:
+    agare, namn = repo.split("/")[-2:]
+    return f"https://{agare.lower()}.github.io/{namn}/"
+
+
 def sidfot(sajt: Sajt) -> str:
     repo = escape(sajt.repo)
     return (
         f'<footer><p>Källkod, ärenden och källor: <a href="{repo}">{repo}</a>. '
+        f'För AI-chattar: <a href="{webbplatsen(sajt.repo)}llms.txt">llms.txt</a>. '
         f"Sidan byggdes {tid(sajt.byggd.date())} klockan {sajt.byggd:%H.%M}.</p></footer>"
     )

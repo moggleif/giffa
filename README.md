@@ -39,7 +39,10 @@ rad med sajten, knappen för mörkt tema och knappen *Meny*, och de andra sajter
 byter till mörkt tema på alla sajterna, och `docs/tema.js` sätter det valda temat innan
 sidan ritas ([beslut 0015](beslut/0015-morkt-tema-i-sajtraden.md)). Ovanför sajtraden
 står på alla sajterna en varning om att sidorna är skapade med AI och kan innehålla fel
-([beslut 0017](beslut/0017-varning-om-ai-overst.md)). Sidan byggs ur ärendena av `webbplats/` och publiceras
+([beslut 0017](beslut/0017-varning-om-ai-overst.md)). En AI-chatt som får en länk hittar
+via sidfoten [`llms.txt`](https://moggleif.github.io/giffa/llms.txt), som pekar på alla ärenden
+som data i `arenden.json` och på de andra sajternas `llms.txt`, och sidan *Fråga en AI* under
+*Om* har frågor att kopiera ([beslut 0023](beslut/0023-ingang-for-ai-chattar.md)). Sidan byggs ur ärendena av `webbplats/` och publiceras
 på GitHub Pages ([beslut 0002](beslut/0002-sidan-byggs-ur-arendena-i-pages-flodet.md)).
 Sidan om kommunstyrelsens möte läses ur en utcheckning av
 [kommunhandlingar](https://github.com/moggleif/kommunhandlingar) med dess

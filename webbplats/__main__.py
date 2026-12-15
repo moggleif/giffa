@@ -1,4 +1,4 @@
-"""Krav: K3–K10, K18, K27, K28, K34 och K40 i KRAV.md. Test: tests/test_bygg.py och
+"""Krav: K3–K10, K18, K27, K28, K34, K40, K41 och K42 i KRAV.md. Test: tests/test_bygg.py och
 tests/test_facit.py.
 
 python3 -m webbplats <utkatalog> <repoadress> <kommunhandlingar>
@@ -19,10 +19,14 @@ from zoneinfo import ZoneInfo
 
 from webbplats import underlag
 from webbplats.arende import Arende, tolka
+from webbplats.arendeindex import arendeindex
 from webbplats.arendesida import arendesida
 from webbplats.bevakar import bevakar
+from webbplats.fraga_ai import SIDA as FRAGA_AI
+from webbplats.fraga_ai import fraga_ai
 from webbplats.kallelsen import kommande
 from webbplats.kartlankar import ur_platser
+from webbplats.llms import llms
 from webbplats.kontroll import kontrollera, kontrollera_omrade
 from webbplats.ksmotet import SIDA as KS_MOTET
 from webbplats.ksmotet import ks_motet
@@ -95,6 +99,9 @@ def sidor(rot: Path, repo: str, pool: Path, byggd: datetime) -> dict[str, str]:
         "bevakar.html": bevakar(sajt, platser, underlag.kallor(las(rot, "KALLOR.md"))),
         KS_MOTET: ks_motet(sajt, motet, arenden, platser),
         "sok.json": sokindex(sajt, arenden, motet),
+        FRAGA_AI: fraga_ai(sajt),
+        "llms.txt": llms(sajt),
+        "arenden.json": arendeindex(sajt, arenden),
     }
     sidorna |= {listan[0]: lista(sajt, arenden, listan, namnen) for listan in LISTOR}
     return sidorna | {a.sida: arendesida(sajt, a) for a in arenden}
