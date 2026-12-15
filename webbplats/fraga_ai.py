@@ -1,4 +1,4 @@
-"""Krav: K42 i KRAV.md, beslut 0023. Test: tests/test_sidor.py.
+"""Krav: K42 i KRAV.md, beslut 0023. Test: tests/test_fraga_ai.py.
 
 Sidan Fråga en AI: länken att ge en AI-chatt och färdiga frågor att
 kopiera, för den som bor i området och för den som är förtroendevald.

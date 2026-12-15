@@ -15,7 +15,7 @@ class Llms(unittest.TestCase):
 
     def test_pekar_pa_arendena_och_deras_format_i_repot(self):
         text = llms(SAJT)
-        self.assertIn("(arenden.json)", text)
+        self.assertIn("(https://agare.github.io/giffa/arenden.json)", text)
         self.assertIn("(https://github.com/agare/giffa/blob/main/bevakning/README.md)", text)
 
     def test_varje_annan_sajt_med_sin_llmstxt_och_sitt_repo(self):

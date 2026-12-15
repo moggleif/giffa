@@ -29,19 +29,19 @@ Indelningen står i [OMRADE.md]({repo}/blob/main/OMRADE.md).
 
 ## Ärendena
 
-- [Alla ärenden som JSON](arenden.json): status, orter, föreningar, händelser, tillfällen att tycka till och källor
+- [Alla ärenden som JSON]({sajten}arenden.json): status, orter, föreningar, händelser, tillfällen att tycka till och källor
 - [Formatet för ett ärende]({repo}/blob/main/bevakning/README.md): vad stegen och fälten betyder
 - [Ärendena som Markdown]({repo}/tree/main/bevakning): en fil per ärende
-- [Tycka till nu](index.html#tycka-till)
-- [Kommunstyrelsens nästa möte, punkt för punkt](ks-motet.html)
-- [Varifrån uppgifterna kommer](bevakar.html)
+- [Tycka till nu]({sajten}index.html#tycka-till)
+- [Kommunstyrelsens nästa möte, punkt för punkt]({sajten}ks-motet.html)
+- [Varifrån uppgifterna kommer]({sajten}bevakar.html)
 """
 
 
 def llms(sajt: Sajt) -> str:
     agare = sajt.repo.rsplit("/", 2)[-2]
     systrar = "".join(syster(agare, *rad) for rad in SYSTRARNA)
-    return INLEDNING.format(repo=sajt.repo) + "\n## Projektets andra sajter\n\n" + systrar
+    return INLEDNING.format(repo=sajt.repo, sajten=webbplatsen(sajt.repo)) + "\n## Projektets andra sajter\n\n" + systrar
 
 
 def syster(agare: str, namn: str, rubrik: str, om: str) -> str:

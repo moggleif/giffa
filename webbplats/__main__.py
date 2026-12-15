@@ -26,10 +26,10 @@ from webbplats.fraga_ai import SIDA as FRAGA_AI
 from webbplats.fraga_ai import fraga_ai
 from webbplats.kallelsen import kommande
 from webbplats.kartlankar import ur_platser
-from webbplats.llms import llms
 from webbplats.kontroll import kontrollera, kontrollera_omrade
 from webbplats.ksmotet import SIDA as KS_MOTET
 from webbplats.ksmotet import ks_motet
+from webbplats.llms import llms
 from webbplats.mall import Sajt
 from webbplats.sidor import LISTOR, lista, startsida
 from webbplats.sok import soksida

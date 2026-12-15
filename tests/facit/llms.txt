@@ -13,12 +13,12 @@ Indelningen står i [OMRADE.md](https://github.com/agare/giffa/blob/main/OMRADE.
 
 ## Ärendena
 
-- [Alla ärenden som JSON](arenden.json): status, orter, föreningar, händelser, tillfällen att tycka till och källor
+- [Alla ärenden som JSON](https://agare.github.io/giffa/arenden.json): status, orter, föreningar, händelser, tillfällen att tycka till och källor
 - [Formatet för ett ärende](https://github.com/agare/giffa/blob/main/bevakning/README.md): vad stegen och fälten betyder
 - [Ärendena som Markdown](https://github.com/agare/giffa/tree/main/bevakning): en fil per ärende
-- [Tycka till nu](index.html#tycka-till)
-- [Kommunstyrelsens nästa möte, punkt för punkt](ks-motet.html)
-- [Varifrån uppgifterna kommer](bevakar.html)
+- [Tycka till nu](https://agare.github.io/giffa/index.html#tycka-till)
+- [Kommunstyrelsens nästa möte, punkt för punkt](https://agare.github.io/giffa/ks-motet.html)
+- [Varifrån uppgifterna kommer](https://agare.github.io/giffa/bevakar.html)
 
 ## Projektets andra sajter
 
