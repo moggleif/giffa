@@ -170,3 +170,8 @@ div.varning strong { font-size: 1.15rem; }
 .punkter .markor span.sokord { background: var(--yta); color: var(--text); }
 .punkter .markor small { align-self: center; color: var(--dampad); margin-left: 0.3rem; }
 .punkter blockquote { margin: 0; padding-left: 0.6rem; border-left: 3px solid var(--accent); }
+.kopierbar { display: flex; gap: 0.75rem; align-items: flex-start; margin: 0 0 0.75rem;
+  padding: 0.75rem; border: 1px solid var(--linje); border-radius: 8px; }
+.kopierbar p { margin: 0; flex: 1; overflow-wrap: anywhere; }
+.kopierbar button { font: inherit; border: 1px solid var(--linje); background: var(--bakgrund);
+  color: inherit; border-radius: 6px; padding: 0.3rem 0.7rem; cursor: pointer; min-height: 2.5rem; }

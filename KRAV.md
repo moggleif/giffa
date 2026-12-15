@@ -574,3 +574,29 @@ eller tillkommit fäller testet. Är ändringen avsedd skrivs facit om med
 ändring. Ärendena i `bevakning/` ingår inte, så en runda ändrar inte
 facit; KS-mötet och sökindexet byggs dock med kungsbackakommuns kod, så
 en ändring där fäller facit också här.
+
+## K41 – En ingång för AI-chattar
+
+**Givet** en AI-chatt som fått en länk till någon sida på Giffå,
+**när** den läser sidan utan att köra skript,
+**så** länkar sidfoten till `llms.txt` i sajtens rot. Den följer
+[llmstxt.org](https://llmstxt.org/): en rubrik, en sammanfattning, en uppmaning
+att ange källan till varje uppgift, länkar till `arenden.json`, till formatet
+för ett ärende och ärendena i repot, och till projektets andra sajter (K35),
+var och en med sin `llms.txt` och sitt repo. **Och** `arenden.json` har alla
+ärenden med fälten ur front matter, orterna, föreningarna som orterna hör
+till, namnen i folkmun, sidan, filen i repot, ingressen, förslaget i korthet,
+händelserna och tillfällena att tycka till med datum, steg, text, källa och
+handlingar, och artiklarna i media.
+
+## K42 – Sidan Fråga en AI
+
+**Givet** sidan *Fråga en AI*, under *Om* i menyn,
+**när** den visas,
+**så** står först adressen till `llms.txt` att ge en AI-chatt, sedan tre
+steg för att komma i gång, och sedan färdiga frågor i två grupper, *Bor du i
+området* och *Förtroendevald*. Varje fråga börjar med att be AI:n läsa
+`llms.txt` och slutar med att be om enkel svenska och källan till varje
+uppgift; det som ska bytas ut står inom hakparentes. Med skript och urklipp
+har varje text en knapp *Kopiera* som lägger den i urklipp och visar
+*Kopierat* en stund; utan dem syns ingen knapp.
