@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from webbplats.rad import lank, poster
 
 MATT = 3
-VARDE = re.compile(r"(\d+(?:,\d+)?) (\S.*)")
+VARDE = re.compile(r"(\d+(?:,\d+)?) ([^\d\s].*)")
 
 
 @dataclass(frozen=True)

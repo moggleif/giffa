@@ -15,10 +15,9 @@ STRECK = ("", ' stroke-dasharray="6 4"', ' stroke-dasharray="2 3"')
 def diagram(varden: list[Varde]) -> str:
     if not varden:
         return ""
-    grupper = enheter(varden)
     figurer = "".join(
-        (f"<h3>{escape(enhet[:1].upper() + enhet[1:])}</h3>" if len(grupper) > 1 else "") + figur([v for v in varden if v.enhet == enhet])
-        for enhet in grupper
+        f"<h3>{escape(enhet[:1].upper() + enhet[1:])}</h3>" + figur([v for v in varden if v.enhet == enhet])
+        for enhet in enheter(varden)
     )
     return f"<h2>Siffror</h2>{figurer}{tabell(varden)}"
 
@@ -65,10 +64,10 @@ class Skala:
 
 
 def steg(storsta: float) -> int:
-    for kandidat in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000):
-        if storsta / kandidat <= 5:
-            return kandidat
-    raise ValueError(f"värdet {storsta} är för stort för diagrammet")
+    tiopotens = 1
+    while storsta / (5 * tiopotens) > 5:
+        tiopotens *= 10
+    return next(f * tiopotens for f in (1, 2, 5) if storsta / (f * tiopotens) <= 5)
 
 
 def serie(index: int, varden: list[Varde], skala: Skala) -> str:

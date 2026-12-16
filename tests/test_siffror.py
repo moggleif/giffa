@@ -29,6 +29,7 @@ class LasaSiffror(unittest.TestCase):
             ["- 2025 · Sjukfrånvaro · 9 % · https://example.org"],
             [rad(2025, "Sjukfrånvaro", "9 %"), rad(2025, "Sjukfrånvaro", "8 %")],
             [rad(2025, matt, "9 %") for matt in "ABCD"],
+            [rad(2025, "Anställda", "1 457 anställda")],
         ):
             with self.subTest(fel=fel), self.assertRaises(ValueError):
                 siffror(fel)
@@ -52,6 +53,7 @@ class RitaDiagram(unittest.TestCase):
 
     def test_anmarkningen_star_i_punktens_titel(self):
         (v,) = siffror([rad(2023, "A", "9 %", "Nytt räknesätt")])
+        self.assertIn("<h3>%</h3>", diagram([v]))
         self.assertIn("<title>2023 A: 9\u00a0%. Nytt räknesätt</title>", diagram([v]))
 
     def test_varje_matt_har_egen_form_och_varje_varde_sin_kalla(self):
@@ -69,7 +71,7 @@ class RitaDiagram(unittest.TestCase):
         self.assertIn("<td>1\u00a0457\u00a0anställda</td>", html)
 
     def test_skalan_steg_ar_1_2_eller_5_gange_tiopotens(self):
-        self.assertEqual([steg(t) for t in (4, 10.5, 21.8, 41, 1602)], [1, 5, 5, 10, 500])
+        self.assertEqual([steg(t) for t in (4, 10.5, 21.8, 41, 1602, 120000)], [1, 5, 5, 10, 500, 50000])
 
     def test_inga_siffror_ger_inget_avsnitt(self):
         self.assertEqual(diagram([]), "")
