@@ -1,8 +1,7 @@
 """Krav: K43 i KRAV.md, beslut 0024. Test: tests/test_siffror.py.
 
 Ärendets Siffror som ett linjediagram i SVG, utan skript, och under det
-en tabell med varje värde och dess källa. Ett år utan värde bryter
-linjen. Måtten skiljs med färg, punktform och streckning.
+en tabell med varje värde och dess källa.
 """
 
 from html import escape
@@ -10,7 +9,6 @@ from html import escape
 from webbplats.siffror import Varde
 
 BREDD, HOJD, VANSTER, HOGER, TOPP, BOTTEN = 640, 300, 58, 22, 14, 34
-FORMER = ("circle", "rect", "polygon")
 STRECK = ("", ' stroke-dasharray="6 4"', ' stroke-dasharray="2 3"')
 
 
@@ -58,11 +56,11 @@ class Skala:
 
 def serie(index: int, varden: list[Varde], skala: Skala) -> str:
     linjer = "".join(
-        f'<polyline points="{" ".join(f"{skala.x(v.ar)},{skala.y(v.tal)}" for v in bit)}"{STRECK[index % 3]}/>'
-        for bit in sammanhangande(varden)
+        f'<polyline points="{" ".join(f"{skala.x(v.ar)},{skala.y(v.tal)}" for v in bit)}"{STRECK[index]}/>'
+        for bit in sammanhangande(varden) if len(bit) > 1
     )
-    punkter = "".join(punkt(index, skala.x(v.ar), skala.y(v.tal), v) for v in varden)
-    return f'<g class="serie serie-{index % 3}">{linjer}{punkter}</g>'
+    punkter = "".join(punkt(index, skala, v) for v in varden)
+    return f'<g class="serie serie-{index}">{linjer}{punkter}</g>'
 
 
 def sammanhangande(varden: list[Varde]) -> list[list[Varde]]:
@@ -75,27 +73,26 @@ def sammanhangande(varden: list[Varde]) -> list[list[Varde]]:
     return bitar
 
 
-def punkt(index: int, x: float, y: float, v: Varde) -> str:
-    titel = f"<title>{v.ar} {escape(v.matt)}: {tal(v)}</title>"
-    if FORMER[index % 3] == "circle":
-        return f'<circle cx="{x}" cy="{y}" r="4">{titel}</circle>'
-    if FORMER[index % 3] == "rect":
-        return f'<rect x="{x - 4}" y="{y - 4}" width="8" height="8">{titel}</rect>'
-    return f'<polygon points="{x},{y - 5} {x + 5},{y + 4} {x - 5},{y + 4}">{titel}</polygon>'
+def punkt(index: int, skala: Skala, v: Varde) -> str:
+    titel = f"{v.ar} {v.matt}: {tal(v)}" + (f". {v.anmarkning}" if v.anmarkning else "")
+    return (
+        f'<g transform="translate({skala.x(v.ar)} {skala.y(v.tal)})">{symbol(index)}'
+        f"<title>{escape(titel)}</title></g>"
+    )
 
 
 def forklaring(matt: list[str]) -> str:
     return "".join(
-        f'<span class="serie serie-{i % 3}"><svg viewBox="-12 -6 24 12" width="2em" height="1em" '
-        f'aria-hidden="true"><line x1="-12" x2="12" y1="0" y2="0"{STRECK[i % 3]}/>'
+        f'<span class="serie serie-{i}"><svg viewBox="-16 -8 32 16" width="2em" height="1em" '
+        f'aria-hidden="true"><line x1="-12" x2="12" y1="0" y2="0"{STRECK[i]}/>'
         f"{symbol(i)}</svg>{escape(m)}</span>"
         for i, m in enumerate(matt)
     )
 
 
 def symbol(index: int) -> str:
-    return ('<circle r="3"/>', '<rect x="-3" y="-3" width="6" height="6"/>',
-            '<polygon points="0,-4 4,3 -4,3"/>')[index % 3]
+    return ('<circle r="4"/>', '<rect x="-4" y="-4" width="8" height="8"/>',
+            '<polygon points="0,-5 5,4 -5,4"/>')[index]
 
 
 def tabell(varden: list[Varde]) -> str:

@@ -9,6 +9,7 @@ from dataclasses import dataclass
 
 from webbplats.rad import lank, poster
 
+MATT = 3
 VARDE = re.compile(r"(\d+(?:,\d+)?) (\S+)")
 
 
@@ -27,6 +28,8 @@ def siffror(rader: list[str]) -> list[Varde]:
     varden = [varde(rad) for rad in rader]
     if len({v.enhet for v in varden}) > 1:
         raise ValueError("siffrorna har olika enheter")
+    if len({v.matt for v in varden}) > MATT:
+        raise ValueError(f"fler än {MATT} mått går inte att skilja åt i diagrammet")
     if len({(v.ar, v.matt) for v in varden}) < len(varden):
         raise ValueError("ett mått har två värden samma år")
     return varden

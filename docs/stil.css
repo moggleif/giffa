@@ -123,7 +123,7 @@ figure.siffror text.ar { text-anchor: middle; }
 .serie-0 { stroke: var(--accent); fill: var(--accent); }
 .serie-1 { stroke: var(--lyft); fill: var(--lyft); }
 .serie-2 { stroke: var(--alla); fill: var(--alla); }
-figcaption { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; }
+figure.siffror figcaption { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; }
 figcaption .serie { display: inline-flex; align-items: center; gap: 0.3rem; }
 figcaption .serie svg { stroke-width: 1.5; }
 table.siffror { border-collapse: collapse; font-variant-numeric: tabular-nums; }

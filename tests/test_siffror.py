@@ -29,6 +29,7 @@ class LasaSiffror(unittest.TestCase):
             ["- 2025 · Sjukfrånvaro · 9 % · https://example.org"],
             [rad(2025, "Sjukfrånvaro", "9 %"), rad(2025, "Antal", "9 st")],
             [rad(2025, "Sjukfrånvaro", "9 %"), rad(2025, "Sjukfrånvaro", "8 %")],
+            [rad(2025, matt, "9 %") for matt in "ABCD"],
         ):
             with self.subTest(fel=fel), self.assertRaises(ValueError):
                 siffror(fel)
@@ -50,9 +51,13 @@ class RitaDiagram(unittest.TestCase):
         self.assertEqual(skala.y(25), 14)
         self.assertEqual((skala.x(2020), skala.x(2023)), (58, 640 - 22))
 
+    def test_anmarkningen_star_i_punktens_titel(self):
+        (v,) = siffror([rad(2023, "A", "9 %", "Nytt räknesätt")])
+        self.assertIn("<title>2023 A: 9\u00a0%. Nytt räknesätt</title>", diagram([v]))
+
     def test_varje_matt_har_egen_form_och_varje_varde_sin_kalla(self):
         html = diagram(self.varden())
-        self.assertEqual(html.count("<polyline"), 3)
+        self.assertEqual(html.count("<polyline"), 1)
         self.assertEqual(html.count("<circle"), 4)
         self.assertEqual(html.count("<rect"), 2)
         self.assertEqual(html.count('href="https://example.org/ar#sida-3"'), 4)

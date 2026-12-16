@@ -31,14 +31,15 @@ Skapa en gren innan något skrivs.
    handlar om flera ärenden står under vart och ett; en som bara nämner
    orten i förbigående tas inte med. Stäng veckans issue med etiketten
    `tidningar` när det är genomgånget.
-   Har en nämnds årsredovisning eller delårsrapport kommit, för in årets
-   värde i *Siffror* för de ärenden som har avsnittet (K43).
-5. **Rundan.** Lägg rundans period sist i `bevakning/rundor.csv`; det är
+5. **Siffrorna.** Har en nämnds årsredovisning kommit, för in årets värde
+   i *Siffror* för de ärenden som har avsnittet (K43). Halvårsvärden ur
+   delårsrapporten blir en händelse, inte ett värde i diagrammet.
+6. **Rundan.** Lägg rundans period sist i `bevakning/rundor.csv`; det är
    den som visas som *Nytt* på startsidan. Bygg sidan och kör testerna
    enligt `README.md` – ett ärende utanför formatet stoppar bygget.
-6. Återge vad källan säger. Inga slutsatser, inga värderingar. Okänt skrivs
+7. Återge vad källan säger. Inga slutsatser, inga värderingar. Okänt skrivs
    som okänt.
-7. Läs din egen diff mot reglerna i `AGENTS.md` innan fasen är klar.
+8. Läs din egen diff mot reglerna i `AGENTS.md` innan fasen är klar.
 
 Committa, och starta sedan granskningsagenten (`.claude/agents/granskare.md`)
 med grenens namn och perioden. Hittar den något blockerande: rätta och gör
