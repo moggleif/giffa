@@ -608,12 +608,12 @@ har varje text en knapp *Kopiera* som lägger den i urklipp och visar
 **Givet** ett ärende som följs i siffror, som sjukfrånvaron eller
 personalomsättningen i en nämnds årsredovisningar,
 **när** ärendets sida byggs,
-**så** står efter *Förslaget i korthet* ett linjediagram utan skript med
-ett mått per linje, åtskilda med färg, punktform och streckning, en skala
+**så** står efter *Förslaget i korthet* ett linjediagram utan skript för
+varje enhet, med enheten som rubrik när de är fler än en, ett mått per linje, åtskilda med färg, punktform och streckning, en skala
 från noll och ett år på den vågräta axeln. Ett år utan värde bryter
 linjen i stället för att ritas som noll. Under diagrammet går tabellen
 *Siffrorna och källorna* att fälla ut, med varje värde, länken till sidan
 det står på och en anmärkning när källan säger emot sig själv eller räknar
 på ett nytt sätt. **Och** `arenden.json` har värdena (K41). Ett värde som
-inte följer formatet, två enheter i samma ärende eller två värden för samma
-mått och år stoppar bygget.
+inte följer formatet, fler än tre mått i samma enhet eller två värden för
+samma mått och år stoppar bygget.

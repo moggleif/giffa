@@ -22,8 +22,11 @@ visualisera än skriva långa texter.
 - **Källan till varje värde** står i en tabell under diagrammet som går att
   fälla ut, med en anmärkning där källan säger emot sig själv eller räknar
   på nytt sätt.
-- **En enhet per ärende.** Två enheter skulle kräva två axlar; inget ärende
-  behöver det än.
+- **Ett diagram per enhet**, i stället för två axlar i samma diagram.
+  Projektägaren ville också se heltid, frisknärvaro, medarbetare per
+  enhetschef och antal anställda, som har andra enheter än sjukfrånvaron.
+- **Högst tre mått per diagram**, så att varje linje har en egen färg,
+  form och streckning.
 
 ## Konsekvenser
 

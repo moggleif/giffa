@@ -6,7 +6,7 @@ en tabell med varje värde och dess källa.
 
 from html import escape
 
-from webbplats.siffror import Varde
+from webbplats.siffror import Varde, enheter
 
 BREDD, HOJD, VANSTER, HOGER, TOPP, BOTTEN = 640, 300, 58, 22, 14, 34
 STRECK = ("", ' stroke-dasharray="6 4"', ' stroke-dasharray="2 3"')
@@ -15,13 +15,22 @@ STRECK = ("", ' stroke-dasharray="6 4"', ' stroke-dasharray="2 3"')
 def diagram(varden: list[Varde]) -> str:
     if not varden:
         return ""
+    grupper = enheter(varden)
+    figurer = "".join(
+        (f"<h3>{escape(enhet[:1].upper() + enhet[1:])}</h3>" if len(grupper) > 1 else "") + figur([v for v in varden if v.enhet == enhet])
+        for enhet in grupper
+    )
+    return f"<h2>Siffror</h2>{figurer}{tabell(varden)}"
+
+
+def figur(varden: list[Varde]) -> str:
     matt = list(dict.fromkeys(v.matt for v in varden))
     skala = Skala(varden)
     serier = "".join(serie(i, [v for v in varden if v.matt == m], skala) for i, m in enumerate(matt))
     return (
-        f'<h2>Siffror</h2><figure class="siffror"><svg viewBox="0 0 {BREDD} {HOJD}" role="img" '
+        f'<figure class="siffror"><svg viewBox="0 0 {BREDD} {HOJD}" role="img" '
         f'aria-label="{escape(", ".join(matt))} år för år">{skala.axlar()}{serier}</svg>'
-        f"<figcaption>{forklaring(matt)}</figcaption></figure>{tabell(varden)}"
+        f"<figcaption>{forklaring(matt)}</figcaption></figure>"
     )
 
 
@@ -29,8 +38,9 @@ class Skala:
     def __init__(self, varden: list[Varde]):
         self.forsta = min(v.ar for v in varden)
         self.sista = max(v.ar for v in varden)
-        self.tak = max(5, -(-max(v.tal for v in varden) // 5) * 5)
-        self.enhet = varden[0].enhet
+        self.steg = steg(max(v.tal for v in varden))
+        self.tak = -(-max(v.tal for v in varden) // self.steg) * self.steg
+        self.enhet = "\u00a0%" if varden[0].enhet.startswith("%") else ""
 
     def x(self, ar: int) -> float:
         steg = (BREDD - VANSTER - HOGER) / max(1, self.sista - self.forsta)
@@ -40,18 +50,25 @@ class Skala:
         return round(HOJD - BOTTEN - tal / self.tak * (HOJD - TOPP - BOTTEN), 1)
 
     def axlar(self) -> str:
-        nivaer = range(0, int(self.tak) + 1, max(1, int(self.tak) // 5))
+        nivaer = range(0, int(self.tak) + 1, int(self.steg))
         return "".join(self.niva(n) for n in nivaer) + "".join(
             f'<text class="ar" x="{self.x(ar)}" y="{HOJD - 10}">{ar}</text>'
-            for ar in range(self.forsta, self.sista + 1, 1 + (self.sista - self.forsta > 8))
+            for ar in range(self.sista, self.forsta - 1, -1 - (self.sista - self.forsta > 8))
         )
 
     def niva(self, tal: int) -> str:
         y = self.y(tal)
         return (
             f'<line class="niva" x1="{VANSTER}" x2="{BREDD - HOGER}" y1="{y}" y2="{y}"/>'
-            f'<text class="niva" x="{VANSTER - 6}" y="{y + 5}">{tal} {escape(self.enhet)}</text>'
+            f'<text class="niva" x="{VANSTER - 6}" y="{y + 5}">{siffra(tal)}{self.enhet}</text>'
         )
+
+
+def steg(storsta: float) -> int:
+    for kandidat in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000):
+        if storsta / kandidat <= 5:
+            return kandidat
+    raise ValueError(f"värdet {storsta} är för stort för diagrammet")
 
 
 def serie(index: int, varden: list[Varde], skala: Skala) -> str:
@@ -97,7 +114,7 @@ def symbol(index: int) -> str:
 
 def tabell(varden: list[Varde]) -> str:
     rader = "".join(
-        f"<tr><td>{v.ar}</td><td>{escape(v.matt)}</td><td>{tal(v)}</td>"
+        f"<tr><td>{v.ar}</td><td>{escape(v.matt)}</td><td>{escape(tal(v))}</td>"
         f'<td><a href="{escape(v.lank)}">{escape(v.kalla)}</a></td><td>{escape(v.anmarkning)}</td></tr>'
         for v in sorted(varden, key=lambda v: (v.matt, -v.ar))
     )
@@ -109,4 +126,8 @@ def tabell(varden: list[Varde]) -> str:
 
 
 def tal(v: Varde) -> str:
-    return f"{v.tal:g}".replace(".", ",") + f"\u00a0{v.enhet}"
+    return f"{siffra(v.tal)}\u00a0{v.enhet}"
+
+
+def siffra(tal: float) -> str:
+    return f"{tal:,.10g}".replace(",", "\u00a0").replace(".", ",")

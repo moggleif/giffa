@@ -147,8 +147,10 @@ redan säger vad det gäller.
 **Siffror** är valfritt och står efter *Förslaget i korthet*: ett värde
 per rad, med år, mått, värde och enhet, källan som länk och en valfri
 anmärkning, åtskilda med ` · ` (K43). Sidan ritar dem som ett diagram med
-ett mått per linje och en tabell med källorna. Alla värden har samma enhet;
-decimaler skrivs med komma och enheten efter ett mellanslag. Skriv bara
+ett mått per linje och en tabell med källorna, ett diagram per enhet och
+högst tre mått i varje. Decimaler skrivs med komma, utan mellanrum mellan
+tusental, och enheten efter ett mellanslag, som `9,4 % av arbetstiden` eller
+`1457 anställda`. Skriv bara
 värden som står i källan, och en anmärkning när två källor eller två sidor
 anger olika värden eller när räknesättet har ändrats.
 

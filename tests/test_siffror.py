@@ -2,7 +2,7 @@
 
 import unittest
 
-from webbplats.diagram import Skala, diagram, sammanhangande
+from webbplats.diagram import Skala, diagram, sammanhangande, steg
 from webbplats.siffror import Varde, siffror
 
 KALLA = "[Årsredovisning s. 3](https://example.org/ar#sida-3)"
@@ -27,7 +27,6 @@ class LasaSiffror(unittest.TestCase):
             [rad(2025, "Sjukfrånvaro", "nio %")],
             [rad(25, "Sjukfrånvaro", "9,5%")],
             ["- 2025 · Sjukfrånvaro · 9 % · https://example.org"],
-            [rad(2025, "Sjukfrånvaro", "9 %"), rad(2025, "Antal", "9 st")],
             [rad(2025, "Sjukfrånvaro", "9 %"), rad(2025, "Sjukfrånvaro", "8 %")],
             [rad(2025, matt, "9 %") for matt in "ABCD"],
         ):
@@ -62,6 +61,15 @@ class RitaDiagram(unittest.TestCase):
         self.assertEqual(html.count("<rect"), 2)
         self.assertEqual(html.count('href="https://example.org/ar#sida-3"'), 4)
         self.assertIn("<td>12\u00a0%</td>", html)
+
+    def test_varje_enhet_far_ett_eget_diagram_med_rubrik(self):
+        html = diagram(siffror([rad(2024, "A", "9 % av arbetstiden"), rad(2024, "B", "1457 anställda")]))
+        self.assertEqual(html.count("<figure"), 2)
+        self.assertIn("<h3>Anställda</h3>", html)
+        self.assertIn("<td>1\u00a0457\u00a0anställda</td>", html)
+
+    def test_skalan_steg_ar_1_2_eller_5_gange_tiopotens(self):
+        self.assertEqual([steg(t) for t in (4, 10.5, 21.8, 41, 1602)], [1, 5, 5, 10, 500])
 
     def test_inga_siffror_ger_inget_avsnitt(self):
         self.assertEqual(diagram([]), "")
