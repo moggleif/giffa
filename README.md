@@ -23,6 +23,7 @@ korten. Fastighetsbeteckningar, platser, gator och detaljplaner i ett ärende
 länkar till kommunens karta. Varje pågående plan visar på kortet och sin sida var den står i plan- och
 bygglagens process och vilka steg som kommer. Ärendets sida har länkar direkt till handlingarna
 under de steg där underlaget finns och, för förslag med innehåll, förslaget i korthet.
+Ett ärende som följs i siffror år för år, som sjukfrånvaron, visar dem som ett diagram med källan till varje värde.
 Utan val syns allt; den som vill väljer en ort direkt, eller först en
 förening för att bara se dess orter, bakom knappen *Ort:*, och valet står
 i adressen och följer med mellan sidorna. Knappen *Sök* i sajtraden

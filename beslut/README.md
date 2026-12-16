@@ -30,3 +30,4 @@ efterhand; ett nytt beslut ersätter det och länkar till det gamla.
 | [0021](0021-sondagsrundan-mergas-automatiskt.md) | Söndagsrundan mergas automatiskt när den är grön |
 | [0022](0022-facit-for-den-byggda-sidan.md) | Facit för den byggda sidan, med fryst klocka |
 | [0023](0023-ingang-for-ai-chattar.md) | En ingång för AI-chattar: llms.txt, ärendena som data och sidan Fråga en AI |
+| [0024](0024-siffror-ar-for-ar-som-diagram.md) | Siffror år för år som diagram på ärendets sida |

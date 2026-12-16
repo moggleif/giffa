@@ -113,6 +113,21 @@ ol.handelser { display: grid; gap: 0.5rem; padding-left: 1.2rem; }
 ul.oversikt { font-size: 1.1rem; display: grid; gap: 0.4rem; }
 .handlingar { display: block; margin-top: 0.3rem; }
 ul.forslaget { display: grid; gap: 0.4rem; }
+figure.siffror { margin: 0; max-width: 40rem; }
+figure.siffror > svg { width: 100%; height: auto; font-size: 1.0625rem; }
+figure.siffror line.niva { stroke: var(--linje); }
+figure.siffror text { fill: var(--dampad); }
+figure.siffror text.niva { text-anchor: end; }
+figure.siffror text.ar { text-anchor: middle; }
+.serie polyline, .serie line { fill: none; stroke-width: 2.5; }
+.serie-0 { stroke: var(--accent); fill: var(--accent); }
+.serie-1 { stroke: var(--lyft); fill: var(--lyft); }
+.serie-2 { stroke: var(--alla); fill: var(--alla); }
+figure.siffror figcaption { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; }
+figcaption .serie { display: inline-flex; align-items: center; gap: 0.3rem; }
+figcaption .serie svg { stroke-width: 1.5; }
+table.siffror { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.siffror th, table.siffror td { text-align: left; padding: 0.2rem 0.6rem 0.2rem 0; vertical-align: top; }
 .media svg { vertical-align: -0.2em; margin-right: 0.25em; color: var(--dampad); }
 .kallas { margin: 0; color: var(--lyft); font-weight: 600; }
 .etikett { display: inline-block; padding: 0.05rem 0.5rem; border-radius: 999px;

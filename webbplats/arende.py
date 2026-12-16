@@ -1,4 +1,4 @@
-"""Krav: K1, K4, K10, K12, K25 och K27 i KRAV.md. Test: tests/test_arende.py.
+"""Krav: K1, K4, K10, K12, K25, K27 och K43 i KRAV.md. Test: tests/test_arende.py.
 
 Läser ett ärende enligt formatet i bevakning/README.md och stoppar med
 felet när något inte följer det.
@@ -8,6 +8,9 @@ import re
 from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import date
+
+from webbplats.rad import LANK, lank, poster
+from webbplats.siffror import Varde, siffror
 
 STATUS = ("pågår", "beslutat", "klart", "avbrutet")
 STEG = {
@@ -24,8 +27,7 @@ STEG = {
 TILLFALLEN = ("samrad", "granskning", "yttrande", "beslut", "vantas")
 KRAVS = ("rubrik", "ort", "organ", "status")
 VALFRIA = ("diarienummer",)
-AVSNITT = ("Förslaget i korthet", "Händelser", "Tycka till", "I media och debatt")
-LANK = re.compile(r"\[([^\]]+)\]\((https://\S+)\)")
+AVSNITT = ("Förslaget i korthet", "Siffror", "Händelser", "Tycka till", "I media och debatt")
 HANDLINGAR = re.compile(rf"Handlingar: {LANK.pattern}(?:, {LANK.pattern})*")
 
 
@@ -63,6 +65,7 @@ class Arende:
     tillfallen: list[Handelse]
     media: list[Mediepost]
     forslaget: list[Punkt]
+    siffror: list[Varde]
     kallas: tuple[str, ...] = ()
 
     @property
@@ -93,6 +96,7 @@ def tolka(fil: str, text: str) -> Arende:
         [handelse(rad, TILLFALLEN) for rad in avsnitt.get("Tycka till", [])],
         [mediepost(rad) for rad in avsnitt.get("I media och debatt", [])],
         [punkt(rad) for rad in avsnitt.get("Förslaget i korthet", [])],
+        siffror(avsnitt.get("Siffror", [])),
     )
 
 
@@ -139,15 +143,3 @@ def mediepost(rad: str) -> Mediepost:
     datum, rubrik, var = poster(rad, 3)
     return Mediepost(date.fromisoformat(datum), *lank(rubrik, rad), var)
 
-
-def poster(rad: str, minst: int, hogst: int | None = None) -> list[str]:
-    delar = rad.removeprefix("- ").split(" · ")
-    if not rad.startswith("- ") or not minst <= len(delar) <= (hogst or minst):
-        raise ValueError(f"raden följer inte formatet: {rad}")
-    return delar
-
-
-def lank(text: str, rad: str) -> tuple[str, str]:
-    if not (traff := LANK.fullmatch(text)):
-        raise ValueError(f"källan är ingen https-länk: {rad}")
-    return traff.group(1), traff.group(2)
