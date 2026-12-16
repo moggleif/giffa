@@ -583,7 +583,8 @@ en ändring där fäller facit också här.
 [llmstxt.org](https://llmstxt.org/): en rubrik, en sammanfattning, en uppmaning
 att ange källan till varje uppgift, länkar till `arenden.json`, till formatet
 för ett ärende och ärendena i repot, och till projektets andra sajter (K35),
-var och en med sin `llms.txt` och sitt repo. **Och** `arenden.json` har alla
+var och en med sin `llms.txt` och sitt repo, och sist hur repona klonas
+utan historik och var i dem man söker. **Och** `arenden.json` har alla
 ärenden med fälten ur front matter, orterna, föreningarna som orterna hör
 till, namnen i folkmun, sidan, filen i repot, ingressen, förslaget i korthet,
 händelserna och tillfällena att tycka till med datum, steg, text, källa och

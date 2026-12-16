@@ -25,3 +25,17 @@ Indelningen står i [OMRADE.md](https://github.com/agare/giffa/blob/main/OMRADE.
 - [Kungsbacka kommun](https://agare.github.io/kungsbackakommun/llms.txt): kommunens kallelser, handlingar och protokoll som Markdown, med index över dokument och paragrafer. Repo: https://github.com/agare/kungsbackakommun
 - [Region Halland](https://agare.github.io/regionhalland/llms.txt): regionens handlingar och protokoll i samma format. Repo: https://github.com/agare/regionhalland
 - [Kungsbacka i siffror](https://agare.github.io/politik/llms.txt): statistik om befolkning, skola och val, med siffrorna som JSON. Repo: https://github.com/agare/politik
+
+## Söka i en egen kopia
+
+En AI med terminal söker snabbast i en klon. Repona är publika; ta bara
+senaste versionen, eftersom historiken är stor:
+
+    git clone --depth 1 https://github.com/agare/giffa
+    git clone --depth 1 https://github.com/agare/kungsbackakommun
+
+Sök sedan med `grep -ril` efter en ort, ett diarienummer eller en
+fastighet. Ärendena ligger i `bevakning/`, handlingarna och protokollen i
+`data/<kommun>/<organ>/<år>/<datum>/`, och kommunens ärenden steg för steg i
+CSV-filer som `initiativ/<kommun>.csv` och `detaljplaner/<kommun>.csv`,
+som kungsbackakommuns AGENTS.md räknar upp.

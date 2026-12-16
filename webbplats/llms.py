@@ -37,12 +37,28 @@ Indelningen står i [OMRADE.md]({repo}/blob/main/OMRADE.md).
 - [Varifrån uppgifterna kommer]({sajten}bevakar.html)
 """
 
+KLONA = """
+## Söka i en egen kopia
+
+En AI med terminal söker snabbast i en klon. Repona är publika; ta bara
+senaste versionen, eftersom historiken är stor:
+
+    git clone --depth 1 https://github.com/{agare}/giffa
+    git clone --depth 1 https://github.com/{agare}/kungsbackakommun
+
+Sök sedan med `grep -ril` efter en ort, ett diarienummer eller en
+fastighet. Ärendena ligger i `bevakning/`, handlingarna och protokollen i
+`data/<kommun>/<organ>/<år>/<datum>/`, och kommunens ärenden steg för steg i
+CSV-filer som `initiativ/<kommun>.csv` och `detaljplaner/<kommun>.csv`,
+som kungsbackakommuns AGENTS.md räknar upp.
+"""
+
 
 def llms(sajt: Sajt) -> str:
     agare = sajt.repo.rsplit("/", 2)[-2]
     systrar = "".join(syster(agare, *rad) for rad in SYSTRARNA)
     inledning = INLEDNING.format(repo=sajt.repo, sajten=webbplatsen(sajt.repo))
-    return inledning + "\n## Projektets andra sajter\n\n" + systrar
+    return inledning + "\n## Projektets andra sajter\n\n" + systrar + KLONA.format(agare=agare)
 
 
 def syster(agare: str, namn: str, rubrik: str, om: str) -> str:
