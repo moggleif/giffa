@@ -144,7 +144,22 @@ eller tjänsteskrivelsen, en per rad med källan som länk efter ` · `. Det
 skrivs när ärendet har ett förslag med innehåll; ingressen räcker när den
 redan säger vad det gäller.
 
-Andra avsnitt än *Förslaget i korthet*, *Händelser*, *Tycka till* och
+**Siffror** är valfritt och står efter *Förslaget i korthet*: ett värde
+per rad, med år, mått, värde och enhet, källan som länk och en valfri
+anmärkning, åtskilda med ` · ` (K43). Sidan ritar dem som ett diagram med
+ett mått per linje och en tabell med källorna. Alla värden har samma enhet;
+decimaler skrivs med komma och enheten efter ett mellanslag. Skriv bara
+värden som står i källan, och en anmärkning när två källor eller två sidor
+anger olika värden eller när räknesättet har ändrats.
+
+```markdown
+## Siffror
+
+- 2025 · Sjukfrånvaro · 9 % · [Årsredovisning 2025 s. 53](https://moggleif.github.io/kungsbackakommun/...#sida-53)
+- 2023 · Personalomsättning · 16,4 % · [Årsredovisning 2024 s. 17](https://moggleif.github.io/kungsbackakommun/...#sida-17) · Årsredovisningen 2023 anger både 15,1 % och 16,4 %
+```
+
+Andra avsnitt än *Förslaget i korthet*, *Siffror*, *Händelser*, *Tycka till* och
 *I media och debatt* stoppar bygget.
 
 **I media och debatt** är valfritt: tidningsartiklar och diskussioner, en

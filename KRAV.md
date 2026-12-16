@@ -587,6 +587,7 @@ var och en med sin `llms.txt` och sitt repo, och sist hur repona klonas
 utan historik och var i dem man söker. **Och** `arenden.json` har alla
 ärenden med fälten ur front matter, orterna, föreningarna som orterna hör
 till, namnen i folkmun, sidan, filen i repot, ingressen, förslaget i korthet,
+siffrorna år för år (K43),
 händelserna och tillfällena att tycka till med datum, steg, text, källa och
 handlingar, och artiklarna i media.
 
@@ -601,3 +602,18 @@ området* och *Förtroendevald*. Varje fråga börjar med att be AI:n läsa
 uppgift; det som ska bytas ut står inom hakparentes. Med skript och urklipp
 har varje text en knapp *Kopiera* som lägger den i urklipp och visar
 *Kopierat* en stund; utan dem syns ingen knapp.
+
+## K43 – Siffror år för år som diagram
+
+**Givet** ett ärende som följs i siffror, som sjukfrånvaron eller
+personalomsättningen i en nämnds årsredovisningar,
+**när** ärendets sida byggs,
+**så** står efter *Förslaget i korthet* ett linjediagram utan skript med
+ett mått per linje, åtskilda med färg, punktform och streckning, en skala
+från noll och ett år på den vågräta axeln. Ett år utan värde bryter
+linjen i stället för att ritas som noll. Under diagrammet går tabellen
+*Siffrorna och källorna* att fälla ut, med varje värde, länken till sidan
+det står på och en anmärkning när källan säger emot sig själv eller räknar
+på ett nytt sätt. **Och** `arenden.json` har värdena (K41). Ett värde som
+inte följer formatet, två enheter i samma ärende eller två värden för samma
+mått och år stoppar bygget.
