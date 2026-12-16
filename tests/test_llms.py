@@ -24,6 +24,11 @@ class Llms(unittest.TestCase):
             self.assertIn(f"(https://agare.github.io/{namn}/llms.txt)", text)
             self.assertIn(f"Repo: https://github.com/agare/{namn}\n", text)
 
+    def test_hur_man_klonar_och_soker(self):
+        text = llms(SAJT)
+        self.assertIn("git clone --depth 1 https://github.com/agare/kungsbackakommun\n", text)
+        self.assertIn("`data/<kommun>/<organ>/<år>/<datum>/`", text)
+
     def test_ber_om_kallan(self):
         self.assertIn("Ange källan till\nvarje uppgift", llms(SAJT))
 
