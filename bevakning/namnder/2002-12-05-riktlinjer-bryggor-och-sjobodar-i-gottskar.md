@@ -7,10 +7,10 @@ status: avbrutet
 ---
 
 Byggnadsnämnden antog 2002 principer för bygglov för bryggor och
-båthus/sjöbodar i Gottskär. Byggnadsnämnden upphävde dem i december 2026, tillsammans
-med två andra styrdokument. Enligt förvaltningen försöker de styra sådant som inte går
-att styra genom råd och riktlinjer, som nockhöjd och byggnadsarea, och
-innehåller daterad information om vad en bygglovsansökan ska innehålla.
+båthus/sjöbodar i Gottskär. Byggnadsnämnden upphävde dem i december 2026,
+tillsammans med två andra styrdokument. Enligt förvaltningen försöker de
+styra sådant som inte går att styra genom råd och riktlinjer, som nockhöjd
+och byggnadsarea, och innehåller daterad information om vad en bygglovsansökan ska innehålla.
 
 ## Händelser
 
