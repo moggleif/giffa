@@ -22,4 +22,4 @@ framgår inte uttryckligen, så kopplingen är osäker.
 
 ## Tycka till
 
-- 2026-12-16 · beslut · Nämnden för Teknik ska besluta om fördelningen av investeringsmedlen 2027 mellan underportföljerna. · [Teknik kallelse, punkt 6](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-2)
+- 2026-12-16 · beslut · Nämnden för Teknik skulle besluta om fördelningen av investeringsmedlen 2027 mellan underportföljerna; protokollet fanns inte i kungsbackakommun än. · [Teknik kallelse, punkt 6](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-2)

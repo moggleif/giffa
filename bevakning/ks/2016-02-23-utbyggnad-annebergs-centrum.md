@@ -36,4 +36,4 @@ Avtalen har diarienummer KS-2019-00257 och avstämningen KS-2024-00163.
 
 ## Tycka till
 
-- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om att förlänga principavtalet och tilläggsavtalet med två år, till 31 december 2028. · [KS kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-699)
+- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om att förlänga principavtalet och tilläggsavtalet med två år, till 31 december 2028; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-699)

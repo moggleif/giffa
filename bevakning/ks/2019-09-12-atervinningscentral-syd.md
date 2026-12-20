@@ -8,8 +8,9 @@ status: pågår
 
 Den tillfälliga återvinningscentralen i Frillesås ska stängas när den nya
 detaljplanen i Rya vinner laga kraft. En permanent återvinningscentral syd
-planeras inom Kläppa 2:2 i Åsa. Nämnden för Teknik ska nu besluta om det
-blir någon tillfällig återvinningscentral under tiden.
+planeras inom Kläppa 2:2 i Åsa. Nämnden för Teknik hade frågan om en tillfällig
+återvinningscentral under tiden på sitt sammanträde 16 december 2026;
+protokollet fanns inte i kungsbackakommun än.
 
 ## Förslaget i korthet
 
@@ -29,7 +30,7 @@ blir någon tillfällig återvinningscentral under tiden.
 
 ## Tycka till
 
-- 2026-12-16 · beslut · Nämnden för Teknik ska besluta om en återvinningscentral i södra Kungsbacka; förslaget är att inte anlägga en tillfällig återvinningscentral och att hänvisa till befintliga anläggningar och kompletterande, tillfälliga insamlingslösningar. · [Teknik kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse från juni](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-59)
+- 2026-12-16 · beslut · Nämnden för Teknik skulle besluta om en återvinningscentral i södra Kungsbacka; förslaget var att inte anlägga en tillfällig återvinningscentral och att hänvisa till befintliga anläggningar och kompletterande, tillfälliga insamlingslösningar; protokollet fanns inte i kungsbackakommun än. · [Teknik kallelse, punkt 9](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse från juni](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-06-17/handlingar.html#sida-59)
 
 ## I media och debatt
 

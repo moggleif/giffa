@@ -17,4 +17,4 @@ Vad utredningen kom fram till står inte i kallelsen.
 
 ## Tycka till
 
-- 2026-12-16 · beslut · Nämnden för Teknik ska besluta om återrapporteringen av uppdraget; förslaget är att förklara uppdraget slutfört. · [Teknik kallelse, punkt 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-1)
+- 2026-12-16 · beslut · Nämnden för Teknik skulle besluta om återrapporteringen av uppdraget; förslaget var att förklara uppdraget slutfört; protokollet fanns inte i kungsbackakommun än. · [Teknik kallelse, punkt 3](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2026/2026-12-16/kallelse.html#sida-1)
