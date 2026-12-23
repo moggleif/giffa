@@ -40,7 +40,7 @@ källorna, så kopplingen är osäker.
 
 ## Tycka till
 
-- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om att anta yttrandet till mark- och miljödomstolen. · [KS kallelse, punkt 16](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-854)
+- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om att anta yttrandet till mark- och miljödomstolen; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 16](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-854)
 
 ## I media och debatt
 

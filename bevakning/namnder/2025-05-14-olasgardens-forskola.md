@@ -20,9 +20,6 @@ halvåret 2026.
 
 ## Händelser
 
+- 2026-12-10 · info · Nämnden för Förskola & Grundskola tog del av utvärderingen av Olasgårdens förskola och antecknade informationen i protokollet. · [FG protokoll § 136](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/protokoll.html#sida-14) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/handlingar.html#sida-90)
 - 2026-11-26 · forslag · Arbetsutskottet för Förskola & Grundskola föreslog att nämnden tar del av utvärderingen av Olasgårdens förskola och antecknar informationen i protokollet. · [Förskola & Grundskola AU protokoll § 131](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg-au/2026/2026-11-26/protokoll.html#sida-22) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg-au/2026/2026-11-26/handlingar.html#sida-112), [Utvärderingen](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg-au/2026/2026-11-26/handlingar.html#sida-114)
 - 2025-05-14 · beslut · Nämnden för Förskola & Grundskola beslutade i lokalresursplanen att Olasgårdens verksamhet fortsätter och att en förnyad utvärdering med fokus på barnantal och driftsekonomi ska redovisas under andra halvåret 2026. · [Förskola & Grundskola protokoll § 53](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2025/2025-05-14/protokoll.html#sida-9) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2025/2025-05-14/handlingar.html#sida-32)
-
-## Tycka till
-
-- 2026-12-10 · beslut · Nämnden för Förskola & Grundskola skulle ta del av utvärderingen av Olasgårdens förskola; protokollet fanns inte i kungsbackakommun än. · [FG kallelse, punkt 8](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/kallelse.html#sida-2) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/fg/2026/2026-12-10/handlingar.html#sida-90)

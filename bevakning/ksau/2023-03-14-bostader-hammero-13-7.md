@@ -16,6 +16,7 @@ Nejlikevägen. Kommunstyrelsens diarienummer är KS-2023-00275.
 
 ## Händelser
 
+- 2026-12-14 · info · Byggnadsnämndens arbetsutskott stämde av arbetet med detaljplanen och lyfte som förutsättningar för planförslaget en större andel småhus, att spara utsiktsplatser och mer natur, punkthus i stället för lameller ut mot skogen och plats för dagvattenhantering. Enligt protokollet innebär punkterna att antalet bostäder måste halveras. · [Byggnadsnämndens AU protokoll § 213](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-12-14/protokoll.html#sida-7)
 - 2026-06-02 · info · Byggnadsnämndens arbetsutskott stämde av arbetet med detaljplanen. · [Bygg-AU protokoll § 90](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2026/2026-06-02/protokoll.html#sida-5)
 - 2025-10-28 · forslag · Byggnadsnämndens arbetsutskott gav samhällsbyggnadskontoret i uppdrag att ta fram förslag till detaljplan. · [Bygg-AU protokoll § 220](https://moggleif.github.io/kungsbackakommun/kungsbacka/bygg-au/2025/2025-10-28/protokoll.html#sida-11)
 - 2025-09-23 · forslag · Kommunstyrelsen godkände projektbeställningen och överlämnade planarbetet till byggnadsnämnden. · [KS protokoll § 180](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-09-23/protokoll.html#sida-16) · Handlingar: [Projektbeställningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-09-23/handlingar.html#sida-163), [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2025/2025-09-23/handlingar.html#sida-175)

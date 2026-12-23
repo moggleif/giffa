@@ -49,5 +49,6 @@ till mark- och miljödomstolen, och utgången står inte i protokollen.
 
 ## I media och debatt
 
+- 2026-12-17 · [Domstolens besked: Så blir det med bygget i Gottskär](https://norrahalland.se/nyheter/domstolens-besked-saa-blir-det-med-bygget-i-gottskar/56998) · Norra Halland
 - 2026-11-06 · [Domstolen synade planerna för Gottskärs nya centrum](https://norrahalland.se/nyheter/domstolen-synade-planerna-for-gottskars-nya-centrum/56263) · Norra Halland
 - 2025-04-08 · [Stoppat krogbygge i Gottskär överklagas](https://norrahalland.se/bostader/stoppat-krogbygge-i-gottskar-overklagas/46839) · Norra Halland

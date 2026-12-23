@@ -24,4 +24,4 @@ upphävs.
 
 ## Tycka till
 
-- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om planbeskedet; arbetsutskottet föreslår detaljplanläggning för bostäder med inriktning mot småhus, utan flerbostadshus. · [KS kallelse, punkt 15](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-801)
+- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om planbeskedet; arbetsutskottet föreslog detaljplanläggning för bostäder med inriktning mot småhus, utan flerbostadshus; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 15](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-801)

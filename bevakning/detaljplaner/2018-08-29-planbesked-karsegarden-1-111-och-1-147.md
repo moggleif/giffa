@@ -25,4 +25,4 @@ komplettering centralt i Onsala kan få en begränsad påverkan på Onsalavägen
 
 ## Tycka till
 
-- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om planbeskedet; arbetsutskottet föreslår besked att kommunen inte avser att pröva åtgärden genom planläggning. · [KS kallelse, punkt 14](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-785)
+- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om planbeskedet; arbetsutskottet föreslog besked att kommunen inte avser att pröva åtgärden genom planläggning; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 14](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-785)

@@ -24,4 +24,4 @@ genomförs, medan de 200 platserna för allmänheten ligger kvar.
 
 ## Tycka till
 
-- 2026-12-15 · beslut · Kommunstyrelsen ska besluta om mobilitetsavtalet. · [KS kallelse, punkt 10](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-733)
+- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om mobilitetsavtalet; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 10](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-733)
