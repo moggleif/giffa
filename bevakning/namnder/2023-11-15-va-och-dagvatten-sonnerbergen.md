@@ -12,9 +12,8 @@ Sönnerbergen i Onsala. Kommunen tog över anläggningen i september 2025 och
 planerar nu att bygga ut dagvattensystemet i området. Hösten 2026 fick
 nämnden för Teknik en rad skrivelser om dagvattenprojektet, bland dem
 invändningar mot utbyggnaden av dagvattenledningar. Skrivelserna är
-diarieförda bland nämndens inkomna handlingar, inte i ärendet, och finns inte
-i kungsbackakommun; protokollen räknar bara upp dem. Planutredningen för
-Sönnerbergen är ett eget ärende.
+diarieförda bland nämndens inkomna handlingar och finns inte i
+kungsbackakommun; protokollen räknar bara upp dem.
 
 ## Händelser
 
