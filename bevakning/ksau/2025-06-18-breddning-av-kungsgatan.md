@@ -19,9 +19,6 @@ Guldgubbegatan, och delar av Drottninggatan.
 
 ## Händelser
 
+- 2026-12-15 · beslut · Kommunstyrelsen godkände projektbeställningen och överlämnade till byggnadsnämnden att upprätta förslag till detaljplan för breddning av Kungsgatan, delen Varlavägen–Onsalavägen, till fyra körfält. · [KS protokoll § 293](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/protokoll.html#sida-25) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-761)
 - 2026-11-17 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunstyrelsen godkänner projektbeställningen och överlämnar planarbetet till byggnadsnämnden. · [KSAU protokoll § 363](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-17/protokoll.html#sida-15) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-17/handlingar.html#sida-100)
 - 2025-06-18 · forslag · Nämnden för Teknik begärde hos kommunstyrelsen en detaljplaneläggning av Kungsgatan, delen Varlavägen–Onsalavägen, för att möjliggöra fyra körfält. · [Teknik protokoll § 77](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-06-18/protokoll-namnden-for-teknik-protokoll-2025-06-18.html#sida-18) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-06-18/handlingar.html#sida-183)
-
-## Tycka till
-
-- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om projektbeställningen och om att lämna över till byggnadsnämnden att upprätta detaljplanen; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 12](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-761)

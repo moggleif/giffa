@@ -27,6 +27,7 @@ källorna, så kopplingen är osäker.
 
 ## Händelser
 
+- 2026-12-15 · yttrande · Kommunstyrelsen antog yttrandet och skickade det till mark- och miljödomstolen vid Vänersborgs tingsrätt. · [KS protokoll § 297](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/protokoll.html#sida-33) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-854)
 - 2026-12-01 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunstyrelsen antar yttrandet och skickar det till mark- och miljödomstolen. · [KSAU protokoll § 373](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/protokoll.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-224), [Yttrandet](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-226), [Miljökonsekvensbeskrivningen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-228)
 - 2026-11-29 · samrad · Mark- och miljödomstolen kungjorde kommunens ansökan om ökat vattenuttag ur Lygnern, mål M 2412-24; synpunkter skulle lämnas senast 3 december 2026. · [Kungörelsen](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-12-01/handlingar.html#sida-227)
 - 2025-11-19 · info · Nämnden för Teknik noterade att Göteborgs Stad sagt upp avtalet om dricksvattenkomplement, med hänvisning till osäkerheten i väntan på besked i vattendomen för Lygnern. · [Teknik protokoll § 126](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-11-19/protokoll-namnden-for-teknik-protokoll-2025-11-19.html#sida-16) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2025/2025-11-19/handlingar.html#sida-571)
@@ -37,10 +38,6 @@ källorna, så kopplingen är osäker.
 - 2021-10-20 · beslut · Nämnden för Teknik gav förvaltningen i uppdrag att ansöka hos mark- och miljödomstolen om en ny vattendom för uttag ur Lygnern och Fjärås Bräcka. · [Teknik protokoll § 98](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2021/2021-10-20/protokoll.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2021/2021-10-20/handlingar.html#sida-9)
 - 2021-09-15 · info · Nämnden för Teknik informerades om behovet av en ny vattendom för uttag ur Lygnern och Fjärås Bräcka. · [Teknik protokoll § 89](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2021/2021-09-15/protokoll.html#sida-8)
 - 2013-10-24 · beslut · Nämnden för Teknik gav förvaltningen i uppdrag att söka utökat tillstånd för vattentäkten i Fjärås Bräcka. · [Teknik protokoll § 113](https://moggleif.github.io/kungsbackakommun/kungsbacka/teknik/2013/2013-10-24/protokoll.html#sida-9)
-
-## Tycka till
-
-- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om att anta yttrandet till mark- och miljödomstolen; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 16](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-6) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-854)
 
 ## I media och debatt
 

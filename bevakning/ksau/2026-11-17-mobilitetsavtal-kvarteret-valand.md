@@ -20,8 +20,5 @@ genomförs, medan de 200 platserna för allmänheten ligger kvar.
 
 ## Händelser
 
+- 2026-12-15 · beslut · Kommunstyrelsen godkände mobilitetsavtalet, som sänker parkeringstalen inom detaljplanen för kvarteret Valand till 0,7 platser per lägenhet, 10 per 1 000 kvadratmeter BTA för kontor och 35 för handel; de 200 platserna för allmänheten står kvar om mobilitetsåtgärderna genomförs. · [KS protokoll § 291](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/protokoll.html#sida-21) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-733)
 - 2026-11-17 · forslag · Kommunstyrelsens arbetsutskott föreslog att kommunstyrelsen godkänner mobilitetsavtalet med fastighetsbolagen i kvarteret, undertecknat av bolagen 2 november 2026. · [KSAU protokoll § 361](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-17/protokoll.html#sida-13) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks-au/2026/2026-11-17/handlingar.html#sida-79)
-
-## Tycka till
-
-- 2026-12-15 · beslut · Kommunstyrelsen skulle besluta om mobilitetsavtalet; protokollet fanns inte i kungsbackakommun än. · [KS kallelse, punkt 10](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/kallelse.html#sida-3) · Handlingar: [Tjänsteskrivelse](https://moggleif.github.io/kungsbackakommun/kungsbacka/ks/2026/2026-12-15/handlingar.html#sida-733)
