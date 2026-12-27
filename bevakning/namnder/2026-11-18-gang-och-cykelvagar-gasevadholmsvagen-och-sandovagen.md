@@ -9,7 +9,8 @@ status: beslutat
 Två medfinansierade cykelprojekt i Tekniks investeringsplan: Gåsevadholmsvägen,
 delen Fjärås Må–Myravägen, och Sandövägen–Sandöhamnsvägen. Nämnden för Teknik
 gav i november 2026 förvaltningen i uppdrag att utreda om de kan tidigareläggas.
-Vad utredningen kom fram till står inte i kallelsen.
+I december 2026 förklarade nämnden uppdraget slutfört; enligt Trafikverket
+kan nya projekt tidigast starta projektplanering år 2030.
 
 ## Händelser
 
